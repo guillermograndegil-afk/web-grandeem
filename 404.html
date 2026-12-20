@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<script>if(/\.pages\.dev$/.test(location.hostname))location.replace("https://www.grandeem.com/"+location.search+location.hash)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GEM · Grande Eventos y Música | Sonido, luces y escenarios para tu evento</title>
+<meta name="description" content="20 años organizando eventos. Sonido, iluminación, escenarios, artistas y DJs para bodas, fiestas, ferias, ayuntamientos, salas y empresas. Sevilla, Huelva, Cádiz, Córdoba, Málaga, Extremadura y toda España.">
+<meta name="theme-color" content="#0f0e0c">
+<meta property="og:title" content="GEM · Tu evento. A lo grande.">
+<meta property="og:description" content="Sonido, luces, escenario y música en directo. Un solo equipo, de la furgoneta al último aplauso.">
+<meta property="og:image" content="media/g_montaje_salon.jpg">
+<link rel="canonical" href="https://grandeem.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Grande Eventos y Música (GEM)","url":"https://grandeem.com","telephone":"+34657096764","email":"direccion@grandeem.com","address":{"@type":"PostalAddress","addressLocality":"Espartinas","addressRegion":"Sevilla","addressCountry":"ES"},"areaServed":["Sevilla","Huelva","Cádiz","Córdoba","Málaga","Extremadura","España"],"sameAs":["https://www.instagram.com/grandeeventosymusica/","https://www.youtube.com/@GRANDEEVENTOSYMUSICA","https://www.facebook.com/255883201541856"]}</script>
+<style>
+/* VOICE: técnico de escenario con oficio; seguro, cercano, con ganas de fiesta
+   IDEA: el escenario cuando se encienden las cabezas móviles y entra la gente
+   PICTURE: vídeos reales en vertical, montajes de truss, pistas llenas
+   COLOUR and TYPE: negro cálido, crema GEM y el oro del logo; Archivo extracondensada 900
+   LAYOUT: hero de tres vídeos, selector por tipo de evento, packs en pestañas, todo a sangre */
+:root{--bg:#0f0e0c;--s1:#171512;--s2:#211e1a;--line:#2f2a24;--ink:#f2eee3;--mut:#b9b1a3;--gold:#f2a93b;--gold2:#ffc56b;--r:18px;--max:1240px;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Archivo,Impact,"Arial Narrow",sans-serif;font-stretch:62%;font-weight:900;text-transform:uppercase;line-height:.92;letter-spacing:.2px;margin:0;text-wrap:balance}
+h2{font-size:clamp(44px,6.4vw,86px)}
+h1 em,h2 em,h3 em{font-style:normal;color:var(--gold)}
+h3{font-size:clamp(28px,2.6vw,38px);line-height:1}
+p{margin:0 0 1em}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(64px,9vw,124px) 0}
+.surface{background:var(--s1);border-block:1px solid var(--line)}
+.kick{color:var(--gold);font-weight:700;font-size:15px;margin-bottom:14px;display:block}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--mut);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:99px;font:800 16px Archivo,sans-serif;text-decoration:none;border:2px solid transparent;transition:transform .2s,background .2s;cursor:pointer;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn.g{background:var(--gold);color:#16120b}.btn.g:hover{background:var(--gold2)}
+.btn.o{border-color:rgba(242,238,227,.5);color:var(--ink);background:rgba(0,0,0,.25)}.btn.o:hover{border-color:var(--ink)}
+.btn.k{background:#16120b;color:var(--ink)}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s}
+header.on{background:rgba(15,14,12,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.logo svg{width:46px;height:38px}
+.logo b{display:block;font-stretch:62%;font-weight:900;font-size:27px;line-height:.85;letter-spacing:.5px}
+.logo small{display:block;font-size:10.5px;letter-spacing:2.4px;font-weight:600;color:var(--mut)}
+.menu{display:flex;gap:2px;margin:0 0 0 auto;list-style:none;padding:0}
+.menu a{display:block;white-space:nowrap;padding:10px 12px;border-radius:99px;text-decoration:none;font-weight:600;font-size:15px;color:#d9d2c5}
+.menu a:hover{color:var(--ink);background:rgba(255,255,255,.07)}
+.nav>.btn{min-height:44px;padding:0 20px;font-size:15px}
+.burger{display:none;margin-left:auto;background:none;border:0;color:var(--ink);width:44px;height:44px;cursor:pointer}
+@media(max-width:1080px){.menu{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:#0f0e0c;padding:12px max(5vw,18px) 22px;border-bottom:1px solid var(--line)}.menu.open{display:flex}.menu a{font-size:18px;padding:12px 4px}.burger{display:block}.nav>.btn{display:none}}
+
+/* hero de tres vídeos */
+.hero{position:relative;min-height:100svh;display:grid;align-items:end;isolation:isolate;overflow:hidden;background:#000}
+.reels{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);gap:4px;z-index:-2}
+.reels video{width:100%;height:100%;object-fit:cover}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#0f0e0c 4%,rgba(15,14,12,.72) 42%,rgba(15,14,12,.25) 75%,rgba(15,14,12,.5)),radial-gradient(ellipse at 20% 80%,rgba(15,14,12,.7),transparent 60%)}
+.hero .wrap{width:100%;padding-top:140px;padding-bottom:clamp(84px,11vh,120px)}
+.badge20{display:inline-flex;align-items:center;gap:12px;background:var(--gold);color:#16120b;border-radius:99px;padding:6px 18px 6px 8px;font-weight:800;font-size:15px}
+.badge20 b{background:#16120b;color:var(--gold);border-radius:99px;padding:2px 10px;font-stretch:62%;font-weight:900;font-size:22px}
+.hero h1{font-size:clamp(70px,13vw,190px);line-height:.84;margin:22px 0 22px}
+.hero h1 span{display:block}
+.hero .lead{color:#efe8dc;max-width:52ch;font-size:clamp(17px,1.6vw,21px)}
+@media(max-width:760px){.reels{grid-template-columns:1fr}.reels video:not(:first-child){display:none}}
+
+/* escenarios */
+.tape{background:var(--gold);color:#16120b;overflow:hidden;white-space:nowrap}
+.tape div{display:inline-block;padding:15px 0;font-stretch:62%;font-weight:900;font-size:27px;text-transform:uppercase;letter-spacing:.4px;animation:tape 45s linear infinite}
+@keyframes tape{to{transform:translateX(-50%)}}
+.proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:linear-gradient(180deg,rgba(15,14,12,.78),rgba(15,14,12,.9)),url(media/w_luces.jpg) center/cover no-repeat;border-bottom:1px solid var(--line)}
+.proof div{background:transparent;border-right:1px solid rgba(242,238,227,.14);padding:clamp(26px,3.5vw,46px) max(3vw,18px)}
+.proof b{display:block;font-stretch:62%;font-weight:900;font-size:clamp(46px,5vw,76px);line-height:.9;color:var(--gold);text-shadow:0 2px 18px rgba(0,0,0,.5);text-transform:uppercase}
+.proof span{display:block;margin-top:8px;font-size:17px;color:#ddd5c7;max-width:30ch}
+@media(max-width:760px){.proof{grid-template-columns:1fr}}
+
+/* selector */
+.chips{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 12px;margin:36px 0 8px;scrollbar-width:none}
+.chip{flex:none;display:flex;align-items:center;gap:12px;padding:6px 20px 6px 6px;border-radius:99px;border:1px solid var(--line);background:var(--s2);color:var(--ink);font:700 16px Archivo,sans-serif;cursor:pointer;min-height:56px}
+.chip img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.chip[aria-selected=true]{background:var(--gold);color:#16120b;border-color:var(--gold)}
+.seg{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:0;border-radius:24px;overflow:hidden;background:var(--s2);border:1px solid var(--line);min-height:560px}
+.seg .ph{position:relative}
+.seg .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.seg .ph span{position:absolute;left:18px;bottom:18px;background:rgba(15,14,12,.85);padding:8px 14px;border-radius:99px;font-weight:700;font-size:14px}
+.seg .tx{padding:clamp(26px,4vw,52px);display:flex;flex-direction:column}
+.seg h3{font-size:clamp(38px,4.2vw,60px);line-height:.9}
+.seg .want{font-size:18px;color:#ddd5c7;margin:18px 0 22px}
+.seg ul{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:12px}
+.seg li{display:grid;grid-template-columns:28px 1fr;gap:10px;font-size:16px}
+.seg li::before{content:"";width:22px;height:22px;border-radius:50%;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%2316120b' stroke-width='3'/%3E%3C/svg%3E") center/14px no-repeat;margin-top:2px}
+.seg .from{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.seg .from small{color:var(--mut);font-size:14px;display:block}
+.seg .from strong{font-stretch:62%;font-weight:900;font-size:34px;line-height:1;white-space:nowrap}
+@media(max-width:860px){.seg{grid-template-columns:1fr}.seg .ph{min-height:300px}}
+
+/* youtube */
+.yt{position:absolute;inset:0;display:block;background:#000 center/cover no-repeat;cursor:pointer;border:0;padding:0;width:100%;height:100%}
+.yt::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,9,8,.85),rgba(10,9,8,.15) 60%)}
+.yt i{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:var(--gold);box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.yt i::after{content:"";position:absolute;left:34px;top:26px;border-left:24px solid #16120b;border-top:16px solid transparent;border-bottom:16px solid transparent}
+.yt b{position:absolute;left:18px;right:18px;bottom:16px;text-align:left;color:#fff;font:800 17px Archivo,sans-serif}
+.yt b small{display:block;color:var(--gold);font-size:13px}
+.yt:hover i{transform:scale(1.06)}
+.yt iframe,.ytwrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ferias{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.ytwrap{position:relative;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;background:#000}
+@media(max-width:760px){.ferias{grid-template-columns:1fr}}
+/* vídeos */
+.vids{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:40px}
+.vid{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:9/16;background:#000}
+.vid video{width:100%;height:100%;object-fit:cover}
+.vid::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(0deg,rgba(10,9,8,.9),transparent)}
+.vid figcaption{position:absolute;left:16px;right:16px;bottom:16px;z-index:1;font-weight:700;line-height:1.3}
+.vid figcaption small{display:block;color:var(--gold);font-weight:700;font-size:13px}
+@media(max-width:900px){.vids{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* montajes */
+.rigs{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:12px;margin-top:40px}
+.rig{position:relative;border-radius:var(--r);overflow:hidden;min-height:440px;margin:0}
+.rig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rig figcaption{position:absolute;left:14px;bottom:14px;right:14px;background:rgba(15,14,12,.85);padding:10px 14px;border-radius:12px;font-size:15px}
+.rig figcaption b{display:block}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.step{background:var(--s2);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.step .n{font-stretch:62%;font-weight:900;font-size:44px;line-height:1;color:var(--gold)}
+.step b{display:block;font-size:18px;margin:6px 0 4px}
+.step p{margin:0;color:var(--mut);font-size:15.5px}
+@media(max-width:900px){.rigs,.steps{grid-template-columns:1fr}.rig{min-height:340px}}
+
+/* packs */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:34px 0 26px}
+.tabs button{min-height:46px;padding:0 20px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--ink);font:700 15.5px Archivo,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--gold);color:#16120b;border-color:var(--gold)}
+.packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}
+.pk{position:relative;background:var(--s2);border:1px solid var(--line);border-radius:var(--r);padding:28px 22px 22px;display:flex;flex-direction:column}
+.pk.top{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold),0 24px 60px rgba(242,169,59,.14)}
+.pk .bd{position:absolute;top:-13px;left:20px;background:var(--gold);color:#16120b;font-weight:800;font-size:13px;padding:4px 12px;border-radius:99px}
+.pk h3{font-size:40px}
+.pk .sub{color:var(--mut);font-size:14.5px;margin:8px 0 14px;min-height:2.6em}
+.pk .pr{font-stretch:62%;font-weight:900;font-size:48px;line-height:1;white-space:nowrap}
+.pk .pr small{font-stretch:100%;font-size:14px;font-weight:600;color:var(--mut)}
+.pk ul{list-style:none;padding:0;margin:16px 0 22px;display:grid;gap:8px;font-size:15px}
+.pk li{padding-left:22px;position:relative}
+.pk li::before{content:"";position:absolute;left:0;top:.5em;width:11px;height:6px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
+.pk .btn{margin-top:auto}
+.note{font-size:14px;color:var(--mut);margin-top:16px}
+.extras{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:10px;margin-top:20px}
+.ex{background:var(--s2);border-radius:14px;padding:15px 17px;border:1px solid var(--line)}
+.ex b{display:block}.ex span{font-size:14px;color:var(--mut)}
+
+/* artistas */
+.art{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,70px);align-items:center}
+.art .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.art .pics img{width:100%;height:100%;object-fit:cover;border-radius:var(--r);aspect-ratio:3/4}
+.art .pics img:first-child{transform:translateY(-26px)}
+.art .pics img:last-child{transform:translateY(26px)}
+.art ul{list-style:none;padding:0;margin:22px 0 28px;display:grid;gap:10px}
+.art li{padding:14px 18px;background:var(--s2);border:1px solid var(--line);border-radius:14px}
+.art li b{color:var(--gold)}
+@media(max-width:860px){.art{grid-template-columns:1fr}.art .pics img{transform:none!important}}
+
+/* reseñas */
+.revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:40px}
+.rv{background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:26px;margin:0}
+.rv .st{color:var(--gold);letter-spacing:3px}
+.rv blockquote{margin:12px 0 16px;font-size:17px}
+.rv figcaption{color:var(--mut);font-size:14px}
+@media(max-width:900px){.revs{grid-template-columns:1fr}}
+
+/* comparador */
+.deal{background:var(--gold);color:#16120b}
+.deal .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(24px,4vw,60px);align-items:center;padding-block:clamp(48px,6vw,84px)}
+.deal h2 em{color:#fff}
+.deal p{font-size:18px;font-weight:500}
+@media(max-width:820px){.deal .wrap{grid-template-columns:1fr}}
+
+/* contacto */
+.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,5vw,70px)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:16px 0;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:14px}
+summary::after{content:"+";color:var(--gold);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);margin:0 0 16px}
+form{background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:clamp(22px,3vw,34px);display:grid;gap:14px;align-self:start}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-size:14.5px;font-weight:600}
+input,select,textarea{font:16px Archivo,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:13px 14px;min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;color:var(--mut)}
+.chk input{width:20px;min-height:20px;height:20px;margin-top:2px;accent-color:var(--gold)}
+.err{color:#ff9a7a;font-size:14px;min-height:1em;margin:0}
+@media(max-width:860px){.contact{grid-template-columns:1fr}}
+@media(max-width:520px){.two{grid-template-columns:1fr}}
+
+footer{background:#0a0908;border-top:1px solid var(--line);padding:60px 0 30px;font-size:15px;color:var(--mut)}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+footer h4{color:var(--ink);margin:0 0 12px;font-size:15px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+footer a{text-decoration:none}footer a:hover{color:var(--gold)}
+.fbot{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;border-top:1px solid var(--line);margin-top:40px;padding-top:22px;font-size:14px}
+@media(max-width:860px){.fgrid{grid-template-columns:1fr 1fr}}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.wa svg{width:32px;height:32px}
+.legal{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.7);display:none;padding:4vh 4vw;overflow:auto}
+.legal:target{display:block}
+.legal article{max-width:780px;margin:0 auto;background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,4vw,48px);color:#ddd5c7;font-size:15.5px}
+.legal h2{font-size:48px;margin-bottom:6px}.legal h3{font:700 17px Archivo,sans-serif;text-transform:none;margin:22px 0 6px;color:var(--ink)}
+.legal .x{float:right;text-decoration:none;font-size:15px;font-weight:700;color:var(--gold)}
+.wink{margin-top:26px;display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;background:linear-gradient(100deg,#2a1d0b,#1a1712);border:1px solid #4a3515;border-radius:var(--r);padding:22px 26px}
+.wink img{width:86px;height:86px;border-radius:50%;object-fit:cover}
+.wink b{font-size:19px}.wink p{margin:4px 0 0;color:var(--mut)}
+@media(max-width:720px){.wink{grid-template-columns:1fr}}
+/* páginas */
+[data-page][hidden]{display:none!important}
+.pghero{position:relative;min-height:78svh;display:grid;align-items:end;isolation:isolate;overflow:hidden;background:#000}
+.pghero::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--img) center/cover;transform:scale(1.04);animation:kb 18s ease-out both}
+.pghero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#0f0e0c 6%,rgba(15,14,12,.6) 55%,rgba(15,14,12,.35))}
+@keyframes kb{to{transform:scale(1.14)}}
+.pghero .wrap{width:100%;padding-top:130px;padding-bottom:clamp(40px,7vh,80px)}
+.pghero h1{font-size:clamp(58px,9vw,132px);line-height:.86;margin:4px 0 20px}
+.pghero .lead{color:#efe8dc;margin-bottom:26px}
+.back{display:inline-block;margin-bottom:18px;color:var(--mut);text-decoration:none;font-weight:700}
+.back:hover{color:var(--gold)}
+.duo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,70px);align-items:center}
+.vstack{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.day{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:2px;counter-reset:d;border-radius:var(--r);overflow:hidden}
+.day li{display:grid;grid-template-columns:54px 1fr;gap:4px 14px;background:var(--s1);padding:18px 20px;counter-increment:d}
+.day li::before{content:counter(d);grid-row:span 2;font-stretch:62%;font-weight:900;font-size:42px;line-height:1;color:var(--gold)}
+.day b{font-size:19px}.day span{color:var(--mut);font-size:15.5px}
+.ytbig{position:relative;aspect-ratio:16/9;border-radius:24px;overflow:hidden;margin-top:34px;background:#000}
+.ytbig .yt i{width:110px;height:110px;margin:-55px 0 0 -55px}
+.ytbig .yt i::after{left:44px;top:33px;border-left-width:32px;border-top-width:22px;border-bottom-width:22px}
+.ytbig .yt b{font-size:clamp(20px,2.4vw,30px)}
+@media(max-width:860px){.duo{grid-template-columns:1fr}}
+.menu a[aria-current]{color:#16120b;background:var(--gold)}
+/* intro */
+#intro{position:fixed;inset:0;z-index:200;display:grid;place-items:center;text-align:center;background:radial-gradient(ellipse at 50% 35%,#2a1d0b,#0a0908 70%);transition:opacity .7s,visibility .7s;padding:24px;overflow:hidden}
+#intro.out{opacity:0;visibility:hidden}
+#intro .iw{position:relative;display:grid;justify-items:center}
+.spk{position:relative;width:clamp(150px,22vw,230px);aspect-ratio:1;margin-bottom:22px}
+.spk svg{position:relative;width:100%;height:100%;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6))}
+#cone{transform-origin:100px 100px;transform:scale(var(--k,1));transition:transform .05s linear}
+#intro:not(.run) #cone{animation:breathe 2.4s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.035)}}
+.rip{position:absolute;inset:8%;border-radius:50%;border:2px solid var(--gold);opacity:0;pointer-events:none}
+.rip.go{animation:rip .9s ease-out forwards}
+@keyframes rip{from{transform:scale(1);opacity:.7}to{transform:scale(2.6);opacity:0}}
+#intro small{display:block;color:var(--gold);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:13px;margin-bottom:14px;min-height:1.2em}
+#intro .q{font-family:Archivo,Impact,sans-serif;font-stretch:62%;font-weight:900;text-transform:uppercase;font-size:clamp(52px,9vw,118px);line-height:.88;margin:0 0 30px}
+#intro .big{display:none;font-size:clamp(64px,12vw,170px)}
+#intro.run #iq,#intro.run .btn,#intro.run .x{display:none}
+#intro.run .big{display:block}
+.big .ln{display:block;white-space:nowrap}
+.big .ln+.ln{color:var(--gold)}
+.big .ch{display:inline-block;opacity:0;transform:translateY(.5em) scale(1.8) rotate(var(--r,0deg));filter:blur(10px);transition:opacity .35s,transform .45s cubic-bezier(.2,1.5,.4,1),filter .35s}
+.big .ch.on{opacity:1;transform:none;filter:none}
+#intro .x{display:block;margin:18px auto 0;background:none;border:0;color:var(--mut);text-decoration:underline;font:500 15px Archivo,sans-serif;cursor:pointer;min-height:44px}
+.strobe{position:fixed;inset:0;z-index:300;background:#fff7e6;pointer-events:none;animation:st .16s ease-out forwards}
+@keyframes st{from{opacity:.9}to{opacity:0}}
+.beamx{position:fixed;inset:0;z-index:199;pointer-events:none;background:conic-gradient(from 160deg at 30% -10%,transparent,rgba(255,197,107,.35) 10deg,transparent 22deg),conic-gradient(from 175deg at 72% -10%,transparent,rgba(255,197,107,.3) 10deg,transparent 22deg);mix-blend-mode:screen;animation:bx 2.4s ease-in-out forwards}
+@keyframes bx{0%{opacity:0}20%{opacity:1}100%{opacity:0}}
+#sp{position:fixed;left:16px;bottom:16px;z-index:70;display:flex;align-items:center;gap:10px;background:rgba(15,14,12,.92);border:1px solid var(--line);border-radius:99px;padding:6px 8px 6px 6px;font-size:14px;max-width:calc(100% - 100px)}
+#sp button{width:40px;height:40px;border-radius:50%;border:0;background:var(--gold);color:#16120b;font-weight:900;cursor:pointer;flex:none}
+#sp .c{background:transparent;color:var(--mut);width:32px}
+#sp span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(prefers-reduced-motion:reduce){.pghero::before,#cone,.beamx,.rip.go{animation:none}.big .ch{transition:none}}
+.rv-in{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.rv-in.vis{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.tape div{animation:none}.rv-in{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+/* v8 */
+.b27{background:linear-gradient(120deg,#2a1d0b,#0f0e0c 70%);border:1px solid var(--gold);border-radius:var(--r);padding:26px;margin:34px auto 0;display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between}
+.b27 h3{font:900 clamp(30px,4vw,46px)/1 Archivo,Impact,sans-serif;text-transform:uppercase;margin:0}
+.b27 h3 em{color:var(--gold);font-style:normal}
+.b27 p{margin:6px 0 0;color:var(--mut)}
+.live-yt{position:relative;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#000;margin-top:26px;max-width:900px}
+.live-yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logoG" viewBox="0 0 120 100"><path d="M86 24 A40 40 0 1 0 90 72" fill="none" stroke="#f2eee3" stroke-width="16"/><polygon points="56,40 112,34 112,58 56,54" fill="#f2a93b"/></symbol></svg>
+
+<div id="intro" role="dialog" aria-modal="true" aria-label="Bienvenida">
+ <div class="iw">
+  <div class="spk" id="spk" aria-hidden="true">
+   <span class="rip"></span><span class="rip"></span><span class="rip"></span>
+   <svg viewBox="0 0 200 200">
+    <defs>
+     <radialGradient id="cg" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#3a342c"/><stop offset=".7" stop-color="#1b1815"/><stop offset="1" stop-color="#0c0b09"/></radialGradient>
+     <radialGradient id="dg" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#ffd28a"/><stop offset="1" stop-color="#b8730f"/></radialGradient>
+    </defs>
+    <circle cx="100" cy="100" r="98" fill="#16130f" stroke="#2f2a24" stroke-width="2"/>
+    <g fill="#3a332b"><circle cx="100" cy="10" r="3"/><circle cx="190" cy="100" r="3"/><circle cx="100" cy="190" r="3"/><circle cx="10" cy="100" r="3"/></g>
+    <circle cx="100" cy="100" r="84" fill="#0d0c0a"/>
+    <g id="cone">
+     <circle cx="100" cy="100" r="80" fill="none" stroke="#2a2520" stroke-width="9"/>
+     <circle cx="100" cy="100" r="74" fill="url(#cg)"/>
+     <g stroke="rgba(255,255,255,.04)" stroke-width="1" fill="none"><circle cx="100" cy="100" r="60"/><circle cx="100" cy="100" r="46"/></g>
+     <circle cx="100" cy="100" r="30" fill="#14110d" stroke="#f2a93b" stroke-width="1.5"/>
+     <g transform="translate(78 82) scale(.37)"><path d="M86 24 A40 40 0 1 0 90 72" fill="none" stroke="#f2eee3" stroke-width="16"/><polygon points="56,40 112,34 112,58 56,54" fill="#f2a93b"/></g>
+    </g>
+   </svg>
+  </div>
+  <small id="ik">Prueba de sonido…</small>
+  <p class="q" id="iq">¿Encendemos<br>las luces?</p>
+  <p class="q big" id="ib" aria-hidden="true"></p>
+  <button class="btn g" id="igo" style="min-width:190px">¡Dale caña!</button>
+  <button class="x" id="ix">Entrar sin sonido</button>
+ </div>
+</div>
+<div id="sp" hidden><button id="spb" aria-label="Pausar música">❚❚</button><span id="spm">Suena: GEM en directo</span><button class="c" id="spx" aria-label="Cerrar reproductor">✕</button></div>
+<header id="top">
+ <div class="wrap nav">
+  <a class="logo" href="#inicio" aria-label="Grande Eventos y Música, inicio"><svg><use href="#logoG"/></svg><span><b>GRANDE</b><small>EVENTOS Y MÚSICA</small></span></a>
+  <ul class="menu" id="menu">
+   <li><a href="#inicio">Inicio</a></li>
+   <li><a href="#bodas">Bodas</a></li>
+   <li><a href="#ferias">Ferias y fiestas</a></li>
+   <li><a href="#packs">Packs y precios</a></li>
+   <li><a href="#directo">En directo</a></li>
+   <li><a href="#contacto">Contacto</a></li>
+  </ul>
+  <a class="btn g" href="#contacto">Consultar mi fecha</a>
+  <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+ </div>
+</header>
+
+<main id="main">
+<div data-page="inicio">
+ <section class="hero">
+  <div class="reels" aria-hidden="true">
+   <video src="media/h2.mp4" poster="media/h2.jpg" autoplay muted loop playsinline></video>
+   <video src="media/h1.mp4" poster="media/h1.jpg" autoplay muted loop playsinline></video>
+   <video src="media/h3.mp4" poster="media/h3.jpg" autoplay muted loop playsinline></video>
+  </div>
+  <div class="wrap">
+   <span class="badge20"><b>20</b> años organizando eventos</span>
+   <h1><span>Tu evento.</span><span><em>A lo grande.</em></span></h1>
+   <p class="lead">Sonido, luces, escenario y la música que haga falta. Tú disfrutas de tu día; nosotros nos encargamos de que todo suene, se vea y funcione, de la furgoneta al último aplauso.</p>
+   <div class="row" style="margin-top:28px">
+    <a class="btn g" href="#contacto">Consultar mi fecha</a>
+    <a class="btn o" href="#packs">Ver packs y precios</a>
+   </div>
+  </div>
+ </section>
+
+ <div class="tape" aria-label="Tipos de evento y servicios"><div id="tape"></div></div>
+
+ <section class="proof" aria-label="Por qué GEM">
+  <div><b>20 años</b><span>organizando eventos: bodas, ferias, fiestas mayores, salas y festivales.</span></div>
+  <div><b>A medida</b><span>Equipo adaptado a lo que necesita cada evento: de la fiesta en casa al escenario de feria.</span></div>
+  <div><b>1 interlocutor</b><span>Una sola persona coordina sonido, luces, escenario, artistas y técnicos.</span></div>
+ </section>
+ <section class="band" id="eventos">
+  <div class="wrap">
+   <span class="kick">¿Qué estás organizando?</span>
+   <h2>Elige tu evento. <em>Te decimos cómo lo haríamos.</em></h2>
+   <div class="chips" role="tablist" id="chips"></div>
+   <div class="seg" id="seg" role="tabpanel" aria-live="polite"></div>
+  </div>
+ </section>
+ <section class="band surface" id="artistas">
+  <div class="wrap art">
+   <div class="pics">
+    <img src="media/w_guitarra_morada.jpg" alt="Guitarrista en directo con luces moradas" loading="lazy">
+    <img src="media/w_humo.jpg" alt="Grupo en el escenario con humo y luces" loading="lazy">
+   </div>
+   <div class="rv-in">
+    <span class="kick">Artistas y DJs</span>
+    <h2>¿Y la música? <em>También la ponemos.</em></h2>
+    <p class="lead" style="margin-top:18px">Detrás de GEM está Calle Botica: rumba, flamenquito y fiesta que han llenado casetas, plazas y salas. Y si buscas otra cosa, te encontramos al artista o al DJ que encaje con tu público.</p>
+    <ul>
+     <li><b>Calle Botica</b> · el directo de la casa, para cóctel, barra libre, feria o escenario grande.</li>
+     <li><b>DJs</b> · el tuyo, con nuestro equipo, o uno de nuestra cartera.</li>
+     <li><b>Cartel a medida</b> · grupos y artistas para fiestas mayores, ferias y festivales.</li>
+    </ul>
+    <div class="row"><a class="btn g" href="https://wa.me/34657096764?text=Hola%20GEM%2C%20busco%20m%C3%BAsica%20para%20mi%20evento.%20Es%20el%20d%C3%ADa%20">Buscar mi música</a><a class="btn o" href="https://callebotica.com" rel="noopener">Ver Calle Botica ↗</a></div>
+   </div>
+  </div>
+ </section>
+ <section class="band">
+  <div class="wrap">
+   <span class="kick">Lo que dicen de nosotros</span>
+   <h2>Cinco estrellas. <em>Y la pista llena.</em></h2>
+   <div class="revs">
+    <figure class="rv rv-in"><div class="st" aria-label="5 estrellas">★★★★★</div><blockquote>A una semana de nuestra boda, el grupo que teníamos nos dio plantón. Guille solucionó mi problema, coordinando con el salón todo y haciendo que nos despreocupásemos. Nuestra boda fue INCREÍBLE.</blockquote><figcaption>Alfonso C. · Google</figcaption></figure>
+    <figure class="rv rv-in"><div class="st" aria-label="5 estrellas">★★★★★</div><blockquote>Los contratamos para nuestra boda y fue INCREÍBLE! Animaron muchísimo a todo el mundo. Además súper puntuales, no nos han puesto problema para nada, súper simpáticos.</blockquote><figcaption>Carmen G. · Google</figcaption></figure>
+    <figure class="rv rv-in"><div class="st" aria-label="5 estrellas">★★★★★</div><blockquote>¡No podemos estar más contentos de haber contado con ellos en nuestra boda! Desde el primer momento consiguieron crear un ambientazo increíble.</blockquote><figcaption>Paloma B. · Google</figcaption></figure>
+   </div>
+  </div>
+ </section>
+ <section class="deal">
+  <div class="wrap">
+   <h2>Que se dispare la fiesta. <em>No el presupuesto.</em></h2>
+   <div>
+    <p>¿Ya tienes otra oferta de sonido, DJ, luces o escenario? Pásanosla y te hacemos una propuesta por escrito con lo mismo, para que compares de verdad.</p>
+    <a class="btn k" href="https://wa.me/34657096764?text=Hola%20GEM%2C%20quiero%20comparar%20un%20presupuesto%20que%20tengo.">Comparar mi presupuesto</a>
+   </div>
+  </div>
+ </section>
+</div>
+<div data-page="bodas" hidden>
+ <section class="pghero" style="--img:url(media/g_montaje_salon.jpg)">
+  <div class="wrap"><a class="back" href="#inicio">← Inicio</a><span class="kick">Bodas</span><h1>Que vuestra boda <em>se recuerde por la fiesta.</em></h1><p class="lead">Ceremonia, cóctel, banquete y barra libre con un solo proveedor. Vosotros, a disfrutar; nosotros, a que todo suene, se vea y funcione.</p><a class="btn g" href="https://wa.me/34657096764?text=Hola%20GEM%2C%20nos%20casamos%20y%20queremos%20consultar%20nuestra%20fecha%3A%20">Consultar nuestra fecha</a></div>
+ </section>
+ <section class="band" style="padding-top:10px;padding-bottom:10px"><div class="wrap"><div class="b27"><div><h3>Bodas <em>2028 y 2029</em></h3><p>2027 está prácticamente completo y ya estamos cerrando fechas para 2028 y 2029. Escríbenos y te decimos al momento si tenemos la vuestra libre.</p></div><div class="row"><a class="btn g" href="https://wa.me/34657096764?text=Hola%20GEM%2C%20nos%20casamos%20y%20queremos%20consultar%20nuestra%20fecha">Consultar nuestra fecha</a></div></div></div></section>
+ <section class="band">
+  <div class="wrap">
+   <div class="duo">
+    <div class="rv-in"><h2>Todo el día, <em>un solo equipo.</em></h2>
+     <ol class="day">
+      <li><b>Ceremonia</b><span>Microfonía para que se oiga cada palabra y música para la entrada.</span></li>
+      <li><b>Cóctel</b><span>Ambiente o directo: Calle Botica, son cubano o lo que os pida el cuerpo.</span></li>
+      <li><b>Banquete</b><span>Sonido para los discursos, los vídeos y las sorpresas.</span></li>
+      <li><b>Barra libre</b><span>DJ, cabezas móviles, humo, fuego frío y pantalla LED si la queréis.</span></li>
+     </ol>
+    </div>
+    <div class="vstack rv-in">
+     <figure class="vid" style="margin:0"><video src="media/v_trompeta.mp4" poster="media/v_trompeta.jpg" autoplay muted loop playsinline></video><figcaption><small>Cóctel</small>Son cubano en el patio</figcaption></figure>
+     <figure class="vid" style="margin:0"><video src="media/v_boda.mp4" poster="media/v_boda.jpg" autoplay muted loop playsinline></video><figcaption><small>Barra libre</small>Directo hasta el final</figcaption></figure>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section class="band surface">
+  <div class="wrap">
+   <h2>Packs de boda. <em>Precio a la vista.</em></h2>
+   <div class="packs" id="packs-bodas" style="margin-top:34px"></div>
+   <p class="note">Precios sin IVA. Te lo confirmamos todo por escrito en tu presupuesto.</p>
+   <div class="wink"><img src="media/w_guitarra_morada.jpg" alt="Guitarrista de Calle Botica en directo"><div><b>Un guiño para los novios</b><p>Si a vuestro pack le sumáis Calle Botica en el cóctel o la barra libre, os llevaréis una grata sorpresa. Y el DJ, el que os guste: el vuestro o uno de nuestra cartera.</p></div><a class="btn g" href="https://wa.me/34657096764?text=Hola%20GEM%2C%20queremos%20la%20sorpresa%20de%20Calle%20Botica%20para%20nuestra%20boda.">Quiero la sorpresa</a></div>
+   <h3 style="margin-top:50px">Extras para subirlo de nivel</h3>
+   <div class="extras" id="extras-bodas"></div>
+  </div>
+ </section>
+</div>
+<div data-page="ferias" hidden>
+ <section class="pghero" style="--img:url(media/w_feria_luces.jpg)">
+  <div class="wrap"><a class="back" href="#inicio">← Inicio</a><span class="kick">Ferias, casetas y fiestas mayores</span><h1>Que la caseta suene <em>toda la feria.</em></h1><p class="lead">Equipo instalado antes del alumbrado, asistencia técnica todas las noches y, si quieres, los grupos. Y para los ayuntamientos, las fiestas llave en mano.</p><a class="btn g" href="https://wa.me/34657096764?text=Hola%20GEM%2C%20quiero%20preparar%20la%20caseta%20o%20las%20fiestas%20de%20">Preparar mi feria</a></div>
+ </section>
+ <section class="band">
+  <div class="wrap">
+   <h2>Así suena <em>una caseta nuestra.</em></h2>
+   <div class="ytbig rv-in"><button class="yt" data-yt="InEOOtlm9lA" style="background-image:url(media/w_caseta_bateria.jpg)" aria-label="Ver vídeo: Calle Botica en la caseta Por Chiripa"><i></i><b><small>Caseta Por Chiripa</small>Calle Botica, fin de fiesta a reventar</b></button></div>
+   <div class="ferias">
+    <div class="ytwrap rv-in"><button class="yt" data-yt="HbXJGbdlHnE" style="background-image:url(media/w_feria_luces.jpg)" aria-label="Ver vídeo: Calle Botica en la caseta del Real Círculo de Labradores"><i></i><b><small>Feria de Sevilla 2022</small>Caseta del Real Círculo de Labradores</b></button></div>
+    <figure class="rig rv-in" style="min-height:0;aspect-ratio:16/9"><img src="media/w_ayuntamiento.jpg" alt="Escenario de fiestas frente a un ayuntamiento" loading="lazy"><figcaption><b>Fiestas mayores</b>Escenario, sonido y cartel llave en mano</figcaption></figure>
+   </div>
+  </div>
+ </section>
+ <section class="band surface">
+  <div class="wrap">
+   <h2>Para tu caseta <em>o tu pueblo.</em></h2>
+   <div class="packs" id="packs-ferias" style="margin-top:34px"></div>
+   <p class="note">Precios sin IVA. Te lo confirmamos todo por escrito en tu presupuesto.</p>
+  </div>
+ </section>
+</div>
+<div data-page="directo" hidden>
+ <section class="pghero" style="--img:url(media/m_paraguas2.jpg);min-height:62svh"><div class="wrap"><a class="back" href="#inicio">← Inicio</a><span class="kick">En directo</span><h1>Así suena <em>un evento GEM.</em></h1><p class="lead">Sin filtros ni bancos de imágenes: montajes, pruebas y pistas llenas de nuestros últimos eventos.</p></div></section>
+ <section class="band" id="directo-top">
+  <div class="wrap">
+   <div class="bln rv-in">
+    <div class="blnv"><video src="media/v_bailen.mp4" poster="media/v_bailen.jpg" preload="none" playsinline controls aria-label="Vídeo de GEM: un palacio, poco sitio y mucha gente"></video></div>
+    <div class="blnt">
+     <span class="kick">El reto</span>
+     <h2>Un palacio, poco sitio <em>y mucha gente.</em></h2>
+     <p class="lead">Casa Palacio de Bailén. No es lo mismo montar en un palacio que en un exterior con todo el espacio del mundo. Lo medimos, lo probamos la víspera con Néstor y, por la noche, la sala llena y bailando.</p>
+     <p style="color:var(--mut);margin-top:12px">Dale al play y súbele el volumen.</p>
+    </div>
+   </div>
+   <div class="vids" style="margin-top:56px">
+    <figure class="vid rv-in" style="margin:0"><video src="media/v_montaje_convento.mp4" poster="media/v_montaje_convento.jpg" autoplay muted loop playsinline></video><figcaption><small>Montaje</small>Así se monta una boda en un convento</figcaption></figure>
+    <figure class="vid rv-in" style="margin:0"><video src="media/v_boda.mp4" poster="media/v_boda.jpg" autoplay muted loop playsinline></video><figcaption><small>Boda</small>Directo en el patio</figcaption></figure>
+    <figure class="vid rv-in" style="margin:0"><video src="media/v_trompeta.mp4" poster="media/v_trompeta.jpg" autoplay muted loop playsinline></video><figcaption><small>Cóctel</small>Son cubano con sonido de GEM</figcaption></figure>
+    <figure class="vid rv-in" style="margin:0"><video src="media/v_mosto.mp4" poster="media/v_mosto.jpg" autoplay muted loop playsinline></video><figcaption><small>Sala</small>El Mosto, a reventar</figcaption></figure>
+   </div>
+   <h3 style="margin-top:56px">En la feria</h3>
+   <p style="color:var(--mut);margin-top:8px">Calle Botica en caseta, con el sonido montado por nosotros.</p>
+   <div class="ferias">
+    <div class="ytwrap rv-in"><button class="yt" data-yt="InEOOtlm9lA" style="background-image:url(media/w_caseta_bateria.jpg)" aria-label="Ver vídeo: Calle Botica en Por Chiripa"><i></i><b><small>Caseta Por Chiripa</small>Fin de fiesta a reventar</b></button></div>
+    <div class="ytwrap rv-in"><button class="yt" data-yt="HbXJGbdlHnE" style="background-image:url(media/w_feria_luces.jpg)" aria-label="Ver vídeo: Calle Botica en la caseta del Real Círculo de Labradores"><i></i><b><small>Feria de Sevilla 2022</small>Caseta del Real Círculo de Labradores</b></button></div>
+   </div>
+   <div class="rigs">
+    <figure class="rig rv-in"><img src="media/g_montaje_salon.jpg" alt="Puente de truss con cabezas móviles montado por GEM en un salón" loading="lazy"><figcaption><b>Truss, cabezas móviles y sonido line</b>Producción completa en un salón de bodas</figcaption></figure>
+    <figure class="rig rv-in"><img src="media/g_montaje_capilla.jpg" alt="Escenario de GEM montado en un patio de piedra" loading="lazy"><figcaption><b>Escenario listo antes de que llegue nadie</b>Montado, probado y esperando</figcaption></figure>
+    <figure class="rig rv-in"><img src="media/g_gem_camiseta.jpg" alt="Técnico de GEM trabajando en un evento" loading="lazy"><figcaption><b>Nuestro técnico, de principio a fin</b>No te dejamos el equipo y nos vamos</figcaption></figure>
+   </div>
+   <div class="steps">
+    <div class="step rv-in"><span class="n">1</span><b>Nos cuentas tu idea</b><p>Fecha, sitio y lo que te imaginas. Lo que necesita el evento lo pensamos nosotros.</p></div>
+    <div class="step rv-in"><span class="n">2</span><b>Propuesta clara, por escrito</b><p>Qué llevamos, quién va, horarios y precio cerrado. Sin letra pequeña.</p></div>
+    <div class="step rv-in"><span class="n">3</span><b>Tú, a disfrutar</b><p>Montamos, probamos, operamos y recogemos. Tú solo tienes que pasarlo en grande.</p></div>
+   </div>
+  </div>
+ </section>
+</div>
+<div data-page="packs" hidden>
+ <section class="pghero" style="--img:url(media/g_montaje_capilla.jpg);min-height:62svh"><div class="wrap"><a class="back" href="#inicio">← Inicio</a><span class="kick">Packs y precios</span><h1>Packs claros. <em>Precio a la vista.</em></h1><p class="lead">Todos con sonido profesional y sus subgraves: aquí no se monta nada a medias.</p></div></section>
+ <section class="band" id="packs-top">
+  <div class="wrap">
+   <div class="tabs" style="margin-top:0" role="tablist" id="tabs"></div>
+   <div class="packs" id="packlist" role="tabpanel"></div>
+   <p class="note">Precios sin IVA. Te lo confirmamos todo por escrito en tu presupuesto.</p>
+   <h3 style="margin-top:54px">Extras para subirlo de nivel</h3>
+   <p style="color:var(--mut);margin-top:8px">Añádelos a cualquier pack. Te pasamos el precio con tu presupuesto.</p>
+   <div class="extras" id="extras"></div>
+  </div>
+ </section>
+</div>
+ <section class="band" id="contacto">
+  <div class="wrap contact">
+   <div>
+    <span class="kick">Consultar mi fecha</span>
+    <h2>Cuéntanos <em>qué celebramos.</em></h2>
+    <p class="lead" style="margin-top:18px">Con cuatro datos te decimos si tenemos tu fecha libre y te preparamos la propuesta. Sin compromiso.</p>
+    <p style="font-size:18px"><b>Teléfono y WhatsApp: 657 096 764</b><br><span style="color:var(--mut)">direccion@grandeem.com · Guillermo Grande</span></p>
+    <p style="color:var(--mut);font-size:15px">Desde Espartinas (Sevilla) a Huelva, Cádiz, Córdoba, Málaga, Extremadura y, si hace falta, a cualquier punto de España.</p>
+    <div class="row" style="margin-bottom:30px"><a class="btn g" href="https://wa.me/34657096764">Escribir por WhatsApp</a><a class="btn o" href="tel:+34657096764">Llamar</a></div>
+    <div id="faq"></div>
+   </div>
+   <form id="f" novalidate>
+    <div class="two"><label>Nombre<input id="fn" autocomplete="name" required></label><label>Teléfono<input id="ft" type="tel" autocomplete="tel" required></label></div>
+    <div class="two"><label>Tipo de evento<select id="fy"><option>Boda</option><option>Fiesta privada</option><option>Feria o caseta</option><option>Ayuntamiento o fiestas</option><option>Sala o festival</option><option>Evento de empresa</option><option>Otro</option></select></label><label>Fecha<input id="fd" placeholder="p. ej. 12 de junio de 2027"></label></div>
+    <label>Lugar<input id="fl" placeholder="p. ej. finca en Carmona"></label>
+    <input type="text" id="fhp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0">
+    <label>¿Qué te imaginas?<textarea id="fm" placeholder="Sonido, luces, DJ, Calle Botica, escenario…"></textarea></label>
+    <label class="chk"><input type="checkbox" id="fc"><span>He leído la <a href="#privacidad">política de privacidad</a> y acepto que GEM use mis datos para responder a mi consulta.</span></label>
+    <p class="err" id="fe" role="alert"></p>
+    <button class="btn g" type="submit">Enviar por WhatsApp</button>
+   </form>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fgrid">
+   <div><a class="logo" href="#inicio"><svg><use href="#logoG"/></svg><span><b style="color:var(--ink)">GRANDE</b><small>EVENTOS Y MÚSICA</small></span></a><p style="margin-top:16px">Tu evento. A lo grande.<br>¿Eres wedding planner, finca, sala o promotor? <a href="https://wa.me/34657096764?text=Hola%20GEM%2C%20soy%20profesional%20del%20sector%20y%20me%20gustar%C3%ADa%20colaborar." style="color:var(--gold)">Hablemos de colaborar →</a></p></div>
+   <div><h4>Eventos</h4><ul><li><a href="#bodas">Bodas</a></li><li><a href="#eventos">Fiestas privadas</a></li><li><a href="#ferias">Ferias y casetas</a></li><li><a href="#ferias">Ayuntamientos</a></li><li><a href="#eventos">Salas y festivales</a></li><li><a href="#eventos">Empresas</a></li></ul></div>
+   <div><h4>Dónde</h4><ul><li>Sonido en Sevilla</li><li>Sonido en Huelva</li><li>Sonido en Cádiz</li><li>Sonido en Córdoba</li><li>Sonido en Málaga</li><li>Eventos en Extremadura</li></ul></div>
+   <div><h4>Contacto</h4><ul><li><a href="tel:+34657096764">657 096 764</a></li><li><a href="mailto:direccion@grandeem.com">direccion@grandeem.com</a></li><li><a href="https://www.instagram.com/grandeeventosymusica/">Instagram</a></li><li><a href="https://www.youtube.com/@GRANDEEVENTOSYMUSICA">YouTube</a></li><li><a href="https://www.facebook.com/255883201541856">Facebook</a></li></ul></div>
+  </div>
+  <div class="fbot"><span>© 2026 Grande Eventos y Música</span><span class="row" style="gap:18px"><a href="#aviso-legal">Aviso legal</a><a href="#privacidad">Privacidad</a><a href="#cookies">Cookies</a></span></div>
+ </div>
+</footer>
+
+<a class="wa" href="https://wa.me/34657096764" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.5 4.9 2 .9 2.8.9 3.8.8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.4z"/></svg></a>
+<div class="legal" id="aviso-legal"><article><a class="x" href="#inicio">Cerrar ✕</a><h2>Aviso legal</h2><p>Última actualización: noviembre de 2026</p>
+<h3>1. Datos del titular</h3><p>En cumplimiento del artículo 10 de la Ley 34/2002, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se informa de los datos del titular de este sitio web: Titular: Guillermo Grande Gil. Nombre comercial: Grande Eventos y Música (GEM). Localidad: Espartinas (Sevilla). Correo electrónico: direccion@grandeem.com. Teléfono: 657 096 764. Actividad: producción técnica y artística de eventos, alquiler y venta de equipos de sonido, iluminación y estructuras, y contratación de artistas.</p>
+<h3>2. Objeto y aceptación</h3><p>Este aviso regula el acceso y uso del sitio web grandeem.com (en adelante, «la web»). Navegar por la web atribuye la condición de usuario e implica la aceptación de este aviso legal, de la política de privacidad y de la política de cookies vigentes en cada momento.</p>
+<h3>3. Uso de la web</h3><p>El usuario se compromete a hacer un uso adecuado de la web y de sus contenidos, conforme a la ley, la buena fe y el orden público, y a no emplearla para actividades ilícitas, ni para dañar los sistemas de GEM o de terceros, ni para introducir virus o cualquier otro elemento que pueda causar daños.</p>
+<h3>4. Propiedad intelectual e industrial</h3><p>Los textos, fotografías, vídeos, diseños, logotipos, la marca «Grande Eventos y Música», el logotipo GEM y el resto de contenidos de la web son titularidad de GEM o de terceros que han autorizado su uso. Queda prohibida su reproducción, distribución, comunicación pública o transformación, total o parcial, sin autorización expresa y por escrito. Las marcas de terceros que aparecen en la web pertenecen a sus respectivos titulares.</p>
+<h3>5. Responsabilidad</h3><p>GEM trabaja para que la información de la web sea correcta y esté actualizada, pero no garantiza la ausencia de errores ni la disponibilidad continua de la web. Los precios, packs y condiciones publicados son orientativos: lo que vincula a las partes es el presupuesto aceptado por escrito. GEM no responde de los daños derivados de un mal uso de la web, ni de interrupciones o fallos técnicos ajenos a su control.</p>
+<h3>6. Enlaces</h3><p>La web contiene enlaces a sitios de terceros (redes sociales, WhatsApp, plataformas de venta de entradas, etc.). GEM no controla esos sitios ni responde de sus contenidos o de sus políticas. Si detectas un enlace a contenidos ilícitos, avísanos en direccion@grandeem.com y lo retiraremos.</p>
+<h3>7. Legislación aplicable</h3><p>Este aviso se rige por la legislación española. Para cualquier controversia, las partes se someten a los juzgados y tribunales que correspondan conforme a la ley. Si el usuario es consumidor, serán competentes los de su domicilio.</p></article></div><div class="legal" id="privacidad"><article><a class="x" href="#inicio">Cerrar ✕</a><h2>Privacidad</h2><p>Última actualización: noviembre de 2026. Esta política explica cómo tratamos tus datos personales, conforme al Reglamento (UE) 2016/679 (RGPD) y a la Ley Orgánica 3/2018 de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD).</p>
+<h3>1. Responsable del tratamiento</h3><p>Guillermo Grande Gil (Grande Eventos y Música, GEM) · Espartinas (Sevilla) · direccion@grandeem.com · 657 096 764.</p>
+<h3>2. Qué datos tratamos</h3><p>Datos de contacto que nos facilitas: nombre, teléfono, correo electrónico. Datos de tu evento: fecha, lugar, número de invitados y necesidades. Datos de contratación y facturación: NIF, dirección y datos de pago, si contratas. Imágenes y vídeos de los eventos en los que trabajamos (ver punto 8). No pedimos datos especialmente protegidos. Si nos escribes en nombre de otra persona, garantizas que le has informado y que está de acuerdo.</p>
+<h3>3. Para qué los usamos y con qué base legal</h3><p>Responder a tus consultas y preparar presupuestos: aplicación de medidas precontractuales a petición tuya (art. 6.1.b RGPD). Prestar el servicio contratado, coordinar el evento y facturar: ejecución del contrato (art. 6.1.b) y cumplimiento de obligaciones legales fiscales y contables (art. 6.1.c). Enviarte novedades y ofertas de GEM: solo con tu consentimiento (art. 6.1.a), que puedes retirar cuando quieras. Defender nuestros derechos ante reclamaciones: interés legítimo (art. 6.1.f).</p>
+<h3>4. Cuánto tiempo los guardamos</h3><p>Las consultas sin contratación, hasta un año después del último contacto. Los datos de clientes, mientras dure la relación y, después, durante los plazos legales (6 años para documentación mercantil y 4 años para la fiscal, como norma general). Los datos para novedades, hasta que retires el consentimiento.</p>
+<h3>5. A quién se comunican</h3><p>No vendemos ni cedemos tus datos. Solo acceden a ellos, en lo necesario, proveedores que nos prestan servicios con contrato de encargo de tratamiento: alojamiento web, correo electrónico (Zoho), el envío del formulario de contacto (FormSubmit), mensajería (WhatsApp), la plataforma de venta de entradas cuando compras una, y nuestra asesoría fiscal y contable. También a administraciones públicas cuando la ley lo exija. Si contratas a un artista o colaborador a través de GEM, le facilitaremos los datos imprescindibles para la actuación.</p>
+<h3>6. Transferencias internacionales</h3><p>Algunos proveedores (por ejemplo, Meta/WhatsApp o Google) pueden tratar datos fuera del Espacio Económico Europeo. Lo hacen con las garantías previstas por el RGPD, como el Marco de Privacidad de Datos UE-EE. UU. o las cláusulas contractuales tipo de la Comisión Europea.</p>
+<h3>7. Tus derechos</h3><p>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad, y retirar tu consentimiento en cualquier momento, escribiendo a direccion@grandeem.com e indicando qué derecho ejerces. Si consideras que no hemos atendido bien tu solicitud, puedes reclamar ante la Agencia Española de Protección de Datos (www.aepd.es).</p>
+<h3>8. Fotografías y vídeos de los eventos</h3><p>GEM puede grabar y fotografiar sus montajes y actuaciones para mostrar su trabajo en la web y en redes sociales. Lo hacemos priorizando planos del montaje, del escenario y del ambiente general, y sin difundir imágenes en las que una persona sea la protagonista sin su consentimiento. El cliente informa a sus invitados de esta posibilidad. Si apareces en alguna publicación y quieres que la retiremos, escríbenos a direccion@grandeem.com y lo haremos.</p>
+<h3>9. Menores</h3><p>La web no está dirigida a menores de 14 años. Si eres menor de esa edad, no nos envíes datos sin el consentimiento de tus padres o tutores.</p>
+<h3>10. Seguridad</h3><p>Aplicamos medidas técnicas y organizativas adecuadas para proteger tus datos frente a pérdidas, accesos no autorizados o usos indebidos.</p></article></div><div class="legal" id="cookies"><article><a class="x" href="#inicio">Cerrar ✕</a><h2>Cookies</h2><p>Última actualización: noviembre de 2026</p><p>Las cookies son pequeños archivos que una web guarda en tu navegador. Según el artículo 22.2 de la LSSI-CE y la Guía sobre el uso de las cookies de la AEPD, solo pueden instalarse cookies que no sean técnicas si tú lo aceptas.</p><p>Esta web no instala cookies de analítica, de publicidad ni de redes sociales. Los botones de Instagram, YouTube, Facebook y WhatsApp son enlaces: al pulsarlos sales a esas plataformas, que aplican sus propias políticas de cookies y privacidad.</p><p>Las fuentes tipográficas se cargan desde Google Fonts. Si en el futuro añadimos analítica o contenido incrustado de redes, te pediremos permiso antes con un aviso con los botones «Aceptar», «Rechazar» y «Configurar», al mismo nivel.</p></article></div>
+
+<script>
+{
+const WA=t=>'https://wa.me/34657096764?text='+encodeURIComponent(t);
+document.getElementById('tape').textContent=('Bodas ✦ Fiestas privadas ✦ Ferias ✦ Casetas ✦ Fiestas mayores ✦ Salas ✦ Festivales ✦ Empresas ✦ Sonido ✦ Luces ✦ Escenarios ✦ Artistas y DJs ✦ ').repeat(3);
+
+const S=[
+ {k:'Bodas',more:'#bodas',img:'g_montaje_salon',chip:'vboda_78',cap:'Producción de GEM en un salón de bodas',
+  h:'Que vuestra boda <em>se recuerde por la fiesta.</em>',
+  w:'Queréis que se oiga cada palabra de la ceremonia, que el cóctel tenga ambiente y que la barra libre no se vacíe hasta el final. Y queréis no tener que preocuparos de nada.',
+  l:['Sonido de ceremonia, cóctel, banquete y barra libre con un solo proveedor','Coordinamos horarios y montaje con vuestra finca o salón','Directo, DJ, luces, humo, fuego frío y pantalla LED si los queréis','Técnico de principio a fin y todo probado antes de que entren los invitados'],
+  f:'Packs de boda desde',p:'1.600 € + IVA',c:'Consultar nuestra fecha',m:'Hola GEM, nos casamos y queremos consultar nuestra fecha: '},
+ {k:'Fiestas privadas',img:'m_lleno1',chip:'m_lleno3',cap:'Fiesta privada a tope',
+  h:'Tu casa, tu finca o tu local. <em>Convertidos en la mejor fiesta.</em>',
+  w:'Cumpleaños, comuniones, aniversarios o la fiesta del año. Quieres que suene bien, que haya luces y que tus invitados no se quieran ir.',
+  l:['Llevamos, montamos y recogemos: tú no tocas un cable','Sonido con subgrave, micrófonos y luces de fiesta','Conecta tu música o tráete a tu DJ; o te ponemos el nuestro','Con técnico o con el equipo instalado y explicado, como prefieras'],
+  f:'Packs para particulares desde',p:'150 € + IVA',c:'Quiero mi fiesta',m:'Hola GEM, quiero organizar una fiesta privada el día '},
+ {k:'Ferias y casetas',more:'#ferias',img:'w_caseta_bateria',yt:'InEOOtlm9lA',ytcap:'Calle Botica en la caseta Por Chiripa',chip:'w_caseta_bateria',cap:'Noche de feria',
+  h:'Una caseta que suene <em>toda la feria.</em>',
+  w:'Necesitas que la caseta esté a punto el primer día y que no falle ni una noche. Y si puede ser, con grupos que llenen la pista.',
+  l:['Equipo instalado y probado antes del alumbrado','Iluminación de caseta y asistencia técnica durante toda la feria','Contratamos los grupos y te organizamos el cartel de noches','Un teléfono que responde si algo pasa'],
+  f:'Caseta completa desde',p:'600 € + IVA',c:'Preparar mi caseta',m:'Hola GEM, quiero preparar la caseta para la feria de '},
+ {k:'Ayuntamientos',more:'#ferias',img:'w_ayuntamiento',chip:'w_plaza_publico',cap:'Escenario frente al ayuntamiento',
+  h:'Fiestas mayores <em>llave en mano.</em>',
+  w:'Buscas a alguien que resuelva el escenario, el sonido, las luces y el cartel, con la documentación en regla y sin sustos el día grande.',
+  l:['Escenario, sonido e iluminación dimensionados para tu plaza','Programación artística: orquestas, grupos y artistas invitados','Técnicos y coordinación de principio a fin','Presupuesto y documentación técnica para el ayuntamiento'],
+  f:'Presupuesto a medida',p:'Consúltanos',c:'Planificar nuestras fiestas',m:'Hola GEM, os escribo de un ayuntamiento para las fiestas de '},
+ {k:'Salas y festivales',img:'m_paraguas2',chip:'m_selfie_publico',cap:'Sala llena',
+  h:'Tú llenas el recinto. <em>Nosotros hacemos que suene.</em>',
+  w:'Organizas el concierto o el festival y necesitas una técnica que esté a la altura del cartel, cumpla horarios y no te dé problemas.',
+  l:['Sonido, luces, escenario y backline','Técnicos de sonido y de luces durante todo el show','Artistas y grupos para completar tu cartel','Pruebas de sonido organizadas y horarios cumplidos'],
+  f:'Producción técnica',p:'A medida',c:'Hablar de mi evento',m:'Hola GEM, organizo un concierto o festival y quiero hablar de la técnica. Es el día '},
+ {k:'Empresas',img:'w_gala_salon',chip:'w_gala_salon',cap:'Cena de gala con música en directo',
+  h:'Galas, congresos y cenas <em>que salen redondas.</em>',
+  w:'Quieres que se oiga a cada ponente, que la presentación luzca y que la cena termine con tus invitados bailando.',
+  l:['Microfonía para ponentes, mesas redondas y entregas de premios','Pantallas LED y ambientación de luces con tu imagen','Música en directo o DJ para el cóctel y la fiesta','Montaje discreto y técnico durante todo el acto'],
+  f:'Presupuesto a medida',p:'Consúltanos',c:'Pedir propuesta',m:'Hola GEM, quiero una propuesta para un evento de empresa el día '}];
+const chips=document.getElementById('chips'),seg=document.getElementById('seg');
+chips.innerHTML=S.map((s,i)=>'<button class="chip" role="tab" data-i="'+i+'"><img src="media/'+s.chip+'.jpg" alt="">'+s.k+'</button>').join('');
+const pick=i=>{const s=S[i];
+ [...chips.children].forEach((b,j)=>b.setAttribute('aria-selected',j===i));
+ seg.innerHTML='<div class="ph">'+(s.yt?'<button class="yt" data-yt="'+s.yt+'" style="background-image:url(media/'+s.img+'.jpg)" aria-label="Ver vídeo: '+s.ytcap+'"><i></i><b><small>Vídeo</small>'+s.ytcap+'</b></button>':'<img src="media/'+s.img+'.jpg" alt="'+s.cap+'"><span>'+s.cap+'</span>')+'</div><div class="tx"><h3>'+s.h+'</h3><p class="want">'+s.w+'</p><ul>'+s.l.map(x=>'<li>'+x+'</li>').join('')+'</ul><div class="from"><div><small>'+s.f+'</small><strong>'+s.p+'</strong></div><div class="row" style="align-items:center"><a class="btn g" href="'+WA(s.m)+'">'+s.c+'</a>'+(s.more?'<a href="'+s.more+'" style="color:var(--gold);font-weight:800;text-decoration:none">Ver más →</a>':'')+'</div></div></div>';
+};
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)pick(+b.dataset.i)});
+pick(0);
+
+const P={
+ 'Bodas':[
+  ['Prende','DJ y luces para la barra libre','1.600 €',['5 horas de DJ profesional','2 altavoces de 15" + 2 subgraves','Cabina de DJ y micrófono','Puente de luces con efectos y mesa DMX','Máquina de humo','Técnico de principio a fin']],
+  ['Subidón','Más pegada en la pista','2.000 €',['Todo lo del pack Prende','4 tótems de truss con 4 cabezas móviles','2 estrobos','Iluminación controlada por mesa DMX']],
+  ['A lo Grande','El montaje que más se ve','2.300 €',['Todo lo del pack Prende','Puente de truss con 6 cabezas móviles','2 estrobos','Iluminación controlada por mesa DMX'],1],
+  ['Gran Final','Para cerrar la noche por todo lo alto','2.700 €',['Todo lo del pack A lo Grande','10 cabezas móviles','Barra láser','2 máquinas de fuego frío','Luces por zonas: cóctel, pista y escenario']],
+  ['Show Total','El fiestón completo, con pantalla gigante','4.300 €',['Todo lo del pack Gran Final','Pantalla LED de 4×3 m detrás de la cabina','Visuales, vídeos y fotos de los novios','Mensajes y dedicatorias en directo']]],
+ 'Fiestas privadas':[
+  ['Arranque','Cumpleaños, comuniones y fiestas en casa','desde 150 €',['2 altavoces + subgrave','1 micrófono','Luces de fiesta','Entrega, montaje y recogida','Equipo instalado 6 horas']],
+  ['Fiestón','Fiestas grandes y eventos privados','desde 350 €',['Sonido con subgraves','2 micrófonos inalámbricos','Puente de luces y máquina de humo','Mesa para conectar tu música o DJ','Técnico en el montaje y la prueba'],1],
+  ['Directo','Para grupos y actuaciones','desde 550 €',['Sonido de directo con subgraves y monitores','Mesa digital y microfonía de instrumentos','Iluminación de escenario','Técnico de sonido toda la actuación']]],
+ 'Ferias y ayuntamientos':[
+  ['Caseta','Sonido para toda la feria','desde 600 €',['Equipo con subgraves instalado y probado','Iluminación de caseta','Asistencia técnica durante la feria','Opción de contratar grupos']],
+  ['Llave en mano','Fiestas, conciertos y actos culturales','Consultar',['Programación artística','Escenario, sonido e iluminación','Técnicos y coordinación','Documentación técnica para el ayuntamiento']]]};
+const tabs=document.getElementById('tabs'),list=document.getElementById('packlist');
+const show=k=>{[...tabs.children].forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));
+ list.innerHTML=P[k].map(p=>'<article class="pk'+(p[4]?' top':'')+'">'+(p[4]?'<span class="bd">El más pedido</span>':'')+'<h3>'+p[0]+'</h3><div class="sub">'+p[1]+'</div><div class="pr">'+p[2]+(p[2]==='Consultar'?'':' <small>+ IVA</small>')+'</div><ul>'+p[3].map(i=>'<li>'+i+'</li>').join('')+'</ul><a class="btn g" href="'+WA('Hola GEM, me interesa el pack '+p[0]+'. Mi evento es el día ')+'">Lo quiero</a></article>').join('');};
+tabs.innerHTML=Object.keys(P).map(k=>'<button role="tab" data-k="'+k+'">'+k+'</button>').join('');
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.k)});
+show('Bodas');
+const card=p=>'<article class="pk'+(p[4]?' top':'')+'">'+(p[4]?'<span class="bd">El más pedido</span>':'')+'<h3>'+p[0]+'</h3><div class="sub">'+p[1]+'</div><div class="pr">'+p[2]+(p[2]==='Consultar'?'':' <small>+ IVA</small>')+'</div><ul>'+p[3].map(i=>'<li>'+i+'</li>').join('')+'</ul><a class="btn g" href="'+WA('Hola GEM, me interesa el pack '+p[0]+'. Mi evento es el día ')+'">Lo quiero</a></article>';
+document.getElementById('packs-bodas').innerHTML=P['Bodas'].map(card).join('');
+document.getElementById('packs-ferias').innerHTML=P['Ferias y ayuntamientos'].map(card).join('');
+
+const ex=[['Pantalla LED 4×3 m','Vídeos, fotos y visuales en directo'],['Sonido de ceremonia','Que todos oigan el «sí, quiero»'],['Sonido ambiente','Música en el cóctel o el banquete'],['Altavoces extra','Para espacios grandes o varias zonas'],['Fuego frío','Chispas frías para la entrada o el primer baile'],['Tarima / escenario','2×2 m o 3×4 m'],['Máquina de humo','Efecto niebla para el baile'],['Alas para la novia','LED, para el momento estelar'],['Fotomatón','Fotos al momento para los invitados'],['Maquillaje fluorescente','Puesto neón para la barra libre'],['Palos de luz de espuma','Para repartir en la pista'],['Punto dulce y chupitos','Chuches y chupitos para la barra libre'],['Calle Botica','Directo en el cóctel o la barra libre'],['Hora extra','Para alargar la fiesta']];
+document.getElementById('extras').innerHTML=ex.map(e=>'<div class="ex"><b>'+e[0]+'</b><span>'+e[1]+'</span></div>').join('');
+document.getElementById('extras-bodas').innerHTML=document.getElementById('extras').innerHTML;
+
+const faq=[['¿Con cuánta antelación reservo?','Cuanto antes, sobre todo para sábados de mayo a octubre. Para bodas, lo normal es reservar con 6 a 12 meses. Para fiestas y alquileres sencillos, con 2 o 3 semanas suele bastar.'],['¿Cobráis desplazamiento?','Los primeros 50 km desde Espartinas (Sevilla) están incluidos. A partir de ahí, se suma un importe por kilómetro que verás desglosado en el presupuesto.'],['¿Y si la fiesta se alarga?','Puedes ampliar sobre la marcha. Cada pack tiene un precio fijo por hora extra que te indicamos por escrito en el presupuesto, para que no haya sorpresas.'],['¿Cuánto tardáis en montar?','Entre 1 y 3 horas según el pack. Llegamos con tiempo para montar y probar todo antes de que entren los invitados.'],['¿Trabajáis al aire libre?','Sí. Revisamos antes el espacio, la toma de corriente y el plan B si llueve.'],['¿El técnico se queda durante el evento?','En los packs de boda, directo, feria y llave en mano, sí, de principio a fin. En los alquileres de particulares dejamos el equipo instalado y te explicamos cómo usarlo.']];
+document.getElementById('faq').innerHTML=faq.map(f=>'<details><summary>'+f[0]+'</summary><p>'+f[1]+'</p></details>').join('');
+
+document.getElementById('f').addEventListener('submit',e=>{
+ e.preventDefault();const v=id=>document.getElementById(id).value.trim(),er=document.getElementById('fe');
+ if(!v('fn')||!v('ft')){er.textContent='Déjanos tu nombre y un teléfono para poder responderte.';return}
+ if(!document.getElementById('fc').checked){er.textContent='Marca la casilla de privacidad para poder enviarlo.';return}
+ er.textContent='';
+ /* copia de cada consulta al correo de GEM, para registrarla en la app */
+ if(!v('fhp'))try{fetch('https://grandeem.pages.dev/api/consulta',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({via:'WhatsApp',nombre:v('fn'),telefono:v('ft'),evento:v('fy'),fecha:v('fd'),lugar:v('fl'),idea:v('fm')})}).catch(()=>{})}catch(x){}
+ if(!v('fhp'))try{fetch('https://formsubmit.co/ajax/direccion@grandeem.com',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'Web GEM · Consulta · '+v('fy')+' · '+(v('fd')||'sin fecha'),_template:'table',_captcha:'false',Web:'grandeem.com',Nombre:v('fn'),Telefono:v('ft'),Evento:v('fy'),Fecha:v('fd'),Lugar:v('fl'),Idea:v('fm')})}).catch(()=>{})}catch(x){}
+ location.href=WA('Hola GEM, soy '+v('fn')+' ('+v('ft')+').\nEvento: '+v('fy')+'\nFecha: '+(v('fd')||'por concretar')+'\nLugar: '+(v('fl')||'por concretar')+'\nMe imagino: '+(v('fm')||'que me aconsejéis'));
+});
+
+/* páginas */
+const PG=[...document.querySelectorAll('[data-page]')].map(d=>d.dataset.page);
+const route=()=>{const h=(location.hash||'#inicio').slice(1);
+ let pg=PG.includes(h)?h:null;const el=pg?null:document.getElementById(h);
+ if(!pg){const host=el&&el.closest('[data-page]');pg=host?host.dataset.page:(document.querySelector('[data-page]:not([hidden])')||{}).dataset?.page||'inicio'}
+ document.querySelectorAll('[data-page]').forEach(d=>d.hidden=d.dataset.page!==pg);
+ document.querySelectorAll('.menu a').forEach(a=>{const k=a.getAttribute('href').slice(1);if(k===pg||k===h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ if(el)requestAnimationFrame(()=>el.scrollIntoView());else{document.documentElement.style.scrollBehavior='auto';window.scrollTo({top:0,behavior:'instant'});requestAnimationFrame(()=>{window.scrollTo(0,0);document.documentElement.style.scrollBehavior=''})}
+ document.querySelectorAll('[data-page]:not([hidden]) video').forEach(v=>{const p=v.play();if(p)p.catch(()=>{})});
+ document.querySelectorAll('[data-page]:not([hidden]) .rv-in').forEach(x=>io&&io.observe(x));};
+let io=null;
+addEventListener('hashchange',route);
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();route()}});
+/* intro con sonido */
+const intro=document.getElementById('intro'),iq=document.getElementById('iq'),ik=document.getElementById('ik'),ib=document.getElementById('ib'),sp=document.getElementById('sp'),spb=document.getElementById('spb'),cone=document.getElementById('cone'),spk=document.getElementById('spk');
+const au=new Audio('media/intro.mp3');au.preload='auto';let noAu=false;au.addEventListener('error',()=>{noAu=true;const x=document.getElementById('sp');if(x)x.remove()});
+let seen=false;try{seen=sessionStorage.getItem('gem_intro')==='1'}catch(e){}
+if(seen||location.hash&&location.hash!=='#inicio')intro.remove();
+const flash=n=>{for(let k=0;k<n;k++)setTimeout(()=>{const f=document.createElement('div');f.className='strobe';document.body.appendChild(f);setTimeout(()=>f.remove(),170)},k*140)};
+const ripple=()=>{if(!spk)return;const r=[...spk.querySelectorAll('.rip')].find(x=>!x.classList.contains('go'));if(!r)return;r.classList.add('go');setTimeout(()=>r.classList.remove('go'),900)};
+let pump=null,ctx=null,an=null;
+const startPump=()=>{let last=0,data=null;
+ if(!noAu)try{ctx=new (window.AudioContext||window.webkitAudioContext)();const src=ctx.createMediaElementSource(au);an=ctx.createAnalyser();an.fftSize=256;src.connect(an);an.connect(ctx.destination);data=new Uint8Array(an.frequencyBinCount)}catch(e){an=null}
+ const t0=performance.now();
+ const tick=()=>{let lv;
+  if(an){an.getByteFrequencyData(data);let s=0;for(let i=1;i<8;i++)s+=data[i];lv=s/7/255}
+  else{const t=(performance.now()-t0)/1000;lv=Math.max(0,Math.sin(t*Math.PI*2*2.1))**6}
+  if(cone)cone.style.setProperty('--k',(1+lv*0.16).toFixed(3));
+  const now=performance.now();if(lv>.72&&now-last>260){ripple();last=now}
+  pump=requestAnimationFrame(tick)};tick()};
+const compose=()=>{const L=['Tu evento.','A lo grande.'];
+ ib.innerHTML=L.map(l=>'<span class="ln">'+[...l].map(c=>c===' '?'<span class="ch on">&nbsp;</span>':'<span class="ch" style="--r:'+(Math.random()*40-20).toFixed(0)+'deg">'+c+'</span>').join('')+'</span>').join('');
+ const ch=[...ib.querySelectorAll('.ch:not(.on)')];
+ const order=ch.map((c,i)=>[i,i*120+Math.random()*260]);
+ order.forEach(([i,t])=>setTimeout(()=>{ch[i].classList.add('on');if(Math.random()<.35)ripple()},t));
+ return ch.length*120+400};
+const closeIntro=()=>{try{sessionStorage.setItem('gem_intro','1')}catch(e){}intro.classList.add('out');const b=document.createElement('div');b.className='beamx';document.body.appendChild(b);setTimeout(()=>{b.remove();intro.remove();if(pump)cancelAnimationFrame(pump)},2400)};
+if(document.getElementById('ix'))document.getElementById('ix').onclick=closeIntro;
+if(document.getElementById('igo'))document.getElementById('igo').onclick=()=>{
+ intro.classList.add('run');ik.textContent='¡Sube el volumen!';
+ au.currentTime=0;const p=au.play();if(p&&p.catch)p.catch(()=>{});
+ startPump();if(ctx&&ctx.resume)ctx.resume();
+ const d=compose();
+ setTimeout(()=>{flash(3);ik.textContent='Grande Eventos y Música'},d+150);
+ setTimeout(()=>{closeIntro();if(!noAu&&document.getElementById('sp'))sp.hidden=false},d+1500);
+};
+spb.onclick=()=>{if(au.paused){au.play();spb.textContent='❚❚';spb.setAttribute('aria-label','Pausar música')}else{au.pause();spb.textContent='▶';spb.setAttribute('aria-label','Reproducir música')}};
+au.addEventListener('ended',()=>{spb.textContent='▶'});
+document.getElementById('spx').onclick=()=>{au.pause();sp.remove()};
+const hd=document.getElementById('top');const onS=()=>hd.classList.toggle('on',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
+const bg=document.getElementById('burger'),mn=document.getElementById('menu');
+bg.onclick=()=>{const o=mn.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
+mn.addEventListener('click',e=>{if(e.target.tagName==='A'){mn.classList.remove('open');bg.setAttribute('aria-expanded',false)}});
+io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('vis');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv-in').forEach(el=>io.observe(el));
+route();
+document.addEventListener('click',e=>{const b=e.target.closest('.yt');if(!b)return;if(/claude/.test(location.hostname)){const l=document.createElement('a');l.href='https://www.youtube.com/watch?v='+b.dataset.yt;l.target='_blank';l.rel='noopener';document.body.appendChild(l);l.click();l.remove();return}const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0';f.allow='autoplay; encrypted-media; fullscreen';f.allowFullscreen=true;f.title=b.getAttribute('aria-label');b.replaceWith(f)});
+document.querySelectorAll('video').forEach(v=>{v.muted=true;const p=v.play();if(p)p.catch(()=>{})});
+}
+</script>
+<script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"fe7a60253cedd0d3e83b2f0c61f7e66e"})});</script>
+<style>.wa{display:none!important}</style>
+<script src="chat/chat-audio.js" data-wa="34657096764" data-nombre="Guille · GEM" data-foto="chat/guille.jpg" data-color="#f2a93b" data-saludo="¡Hola Guille! Te escribo desde la web de Grande Eventos y Música 👋" data-hola="¡Hola! Soy Guille, de Grande Eventos y Música 🙌 Gracias por pasarte. Seguimos por WhatsApp: cuéntame qué evento tienes, la fecha y el sitio." data-audios="chat/audio/gem-1.m4a|chat/audio/gem-2.m4a" data-textos="Hola, soy Guille, de Grande Eventos y Música. Gracias por pasarte por la web. Cuéntame por WhatsApp qué evento tienes y te preparo algo a tu medida. ¡Un abrazo!|Muy buenas, aquí Guille, de Grande Eventos y Música. Detrás de esta web hay una persona de verdad. Sonido, luces, artistas… lo que necesites. Escríbeme por WhatsApp y lo hablamos."></script>
+<style>
+.bln{display:grid;grid-template-columns:minmax(0,360px) 1fr;gap:40px;align-items:center}
+.blnv{border-radius:var(--r);overflow:hidden;aspect-ratio:9/16;background:#000}
+.blnv video{display:block;width:100%;height:100%;object-fit:cover}
+.blnt h2{margin-top:12px}
+@media(max-width:760px){.bln{grid-template-columns:1fr;gap:22px}.blnv{max-width:340px;width:100%;margin:0 auto}}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{const v=document.querySelector('.blnv video');if(v)v.addEventListener('play',()=>{const b=document.getElementById('spb'),sp=document.getElementById('sp');if(b&&sp&&!sp.hidden&&b.getAttribute('aria-label')==='Pausar música')b.click()})});
+</script>
+</body>
+</html>
