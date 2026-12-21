@@ -653,7 +653,7 @@ document.getElementById('f').addEventListener('submit',e=>{
  if(!document.getElementById('fc').checked){er.textContent='Marca la casilla de privacidad para poder enviarlo.';return}
  er.textContent='';
  /* copia de cada consulta al correo de GEM, para registrarla en la app */
- if(!v('fhp'))try{fetch('https://grandeem.pages.dev/api/consulta',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({via:'WhatsApp',nombre:v('fn'),telefono:v('ft'),evento:v('fy'),fecha:v('fd'),lugar:v('fl'),idea:v('fm')})}).catch(()=>{})}catch(x){}
+ if(!v('fhp'))try{fetch('https://callebotica.com/api/consulta',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({via:'WhatsApp',nombre:v('fn'),telefono:v('ft'),evento:v('fy'),fecha:v('fd'),lugar:v('fl'),idea:v('fm')})}).catch(()=>{})}catch(x){}
  if(!v('fhp'))try{fetch('https://formsubmit.co/ajax/direccion@grandeem.com',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'Web GEM · Consulta · '+v('fy')+' · '+(v('fd')||'sin fecha'),_template:'table',_captcha:'false',Web:'grandeem.com',Nombre:v('fn'),Telefono:v('ft'),Evento:v('fy'),Fecha:v('fd'),Lugar:v('fl'),Idea:v('fm')})}).catch(()=>{})}catch(x){}
  location.href=WA('Hola GEM, soy '+v('fn')+' ('+v('ft')+').\nEvento: '+v('fy')+'\nFecha: '+(v('fd')||'por concretar')+'\nLugar: '+(v('fl')||'por concretar')+'\nMe imagino: '+(v('fm')||'que me aconsejéis'));
 });
