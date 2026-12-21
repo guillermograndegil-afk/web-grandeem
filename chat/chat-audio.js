@@ -1,5 +1,5 @@
 /* Chat con nota de voz antes de WhatsApp — Calle Botica / GEM.
-   Uso: <script src="chat-audio.js" data-wa="34657096764" data-nombre="Calle Botica" data-foto="img/chat.jpg"
+   Uso: <script src="chat-audio.js" data-wa="34699652218" data-nombre="Calle Botica" data-foto="img/chat.jpg"
         data-color="#d7262f" data-saludo="¡Hola! Te escribo desde la web 👋" data-audios="audio/cb-1.m4a|audio/cb-2.m4a"
         data-textos="Texto del audio 1|Texto del audio 2">  (cerrar la etiqueta script) */
 (function () {
