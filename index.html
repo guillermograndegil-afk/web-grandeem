@@ -530,7 +530,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold)}
     <div class="two"><label>Tipo de evento<select id="fy"><option>Boda</option><option>Fiesta privada</option><option>Feria o caseta</option><option>Ayuntamiento o fiestas</option><option>Sala o festival</option><option>Evento de empresa</option><option>Otro</option></select></label><label>Fecha<input id="fd" placeholder="p. ej. 12 de junio de 2027"></label></div>
     <label>Lugar<input id="fl" placeholder="p. ej. finca en Carmona"></label>
     <input type="text" id="fhp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0">
-    <label>¿Qué te imaginas?<textarea id="fm" placeholder="Sonido, luces, DJ, Calle Botica, escenario…"></textarea></label>
+    <label>¿Qué te imaginas?<textarea id="fm" maxlength="8000" placeholder="Sonido, luces, DJ, Calle Botica, escenario…"></textarea></label>
     <label class="chk"><input type="checkbox" id="fc"><span>He leído la <a href="#privacidad">política de privacidad</a> y acepto que GEM use mis datos para responder a mi consulta.</span></label>
     <p class="err" id="fe" role="alert"></p>
     <button class="btn g" type="submit">Enviar por WhatsApp</button>
@@ -649,13 +649,16 @@ document.getElementById('faq').innerHTML=faq.map(f=>'<details><summary>'+f[0]+'<
 
 document.getElementById('f').addEventListener('submit',e=>{
  e.preventDefault();const v=id=>document.getElementById(id).value.trim(),er=document.getElementById('fe');
- if(!v('fn')||!v('ft')){er.textContent='Déjanos tu nombre y un teléfono para poder responderte.';return}
+ if(er.dataset.color!==undefined)er.style.color=er.dataset.color;
+ if(!v('fn')||v('ft').replace(/\D/g,'').length<9){er.textContent='Déjanos tu nombre y un teléfono para poder responderte.';return}
  if(!document.getElementById('fc').checked){er.textContent='Marca la casilla de privacidad para poder enviarlo.';return}
  er.textContent='';
- /* copia de cada consulta al correo de GEM, para registrarla en la app */
- if(!v('fhp'))try{fetch('https://callebotica.com/api/consulta',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({via:'WhatsApp',nombre:v('fn'),telefono:v('ft'),evento:v('fy'),fecha:v('fd'),lugar:v('fl'),idea:v('fm')})}).catch(()=>{})}catch(x){}
- if(!v('fhp'))try{fetch('https://formsubmit.co/ajax/direccion@grandeem.com',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'Web GEM · Consulta · '+v('fy')+' · '+(v('fd')||'sin fecha'),_template:'table',_captcha:'false',Web:'grandeem.com',Nombre:v('fn'),Telefono:v('ft'),Evento:v('fy'),Fecha:v('fd'),Lugar:v('fl'),Idea:v('fm')})}).catch(()=>{})}catch(x){}
- location.href=WA('Hola GEM, soy '+v('fn')+' ('+v('ft')+').\nEvento: '+v('fy')+'\nFecha: '+(v('fd')||'por concretar')+'\nLugar: '+(v('fl')||'por concretar')+'\nMe imagino: '+(v('fm')||'que me aconsejéis'));
+ /* guarda la consulta (consulta-wa.js), con copia al correo de GEM; WhatsApp se abre cuando está guardada */
+ const u=WA('Hola GEM, soy '+v('fn')+' ('+v('ft')+').\nEvento: '+v('fy')+'\nFecha: '+(v('fd')||'por concretar')+'\nLugar: '+(v('fl')||'por concretar')+'\nMe imagino: '+(v('fm')||'que me aconsejéis')),seguir=()=>{location.href=u},c=window.consultaWeb;
+ if(v('fhp')||!c)return seguir();
+ return c.tramitar({botones:[document.querySelector('#f button[type=submit]')],aviso:er,seguir,salidas:[['abrir WhatsApp con mi consulta',u]],
+  datos:{via:'WhatsApp',nombre:v('fn'),telefono:v('ft'),evento:v('fy'),fecha:v('fd'),lugar:v('fl'),idea:v('fm')},
+  correo:{url:'https://formsubmit.co/ajax/direccion@grandeem.com',datos:{_subject:'Web GEM · Consulta · '+v('fy')+' · '+(v('fd')||'sin fecha'),_template:'table',_captcha:'false',Web:'grandeem.com',Nombre:v('fn'),Telefono:v('ft'),Evento:v('fy'),Fecha:v('fd'),Lugar:v('fl'),Idea:v('fm')}}});
 });
 
 /* páginas */
@@ -720,7 +723,8 @@ document.querySelectorAll('video').forEach(v=>{v.muted=true;const p=v.play();if(
 </script>
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"fe7a60253cedd0d3e83b2f0c61f7e66e"})});</script>
 <style>.wa{display:none!important}</style>
-<script src="chat/chat-audio.js" data-wa="34699652218" data-nombre="Guille · GEM" data-foto="chat/guille.jpg" data-color="#f2a93b" data-saludo="¡Hola Guille! Te escribo desde la web de Grande Eventos y Música 👋" data-hola="¡Hola! Soy Guille, de Grande Eventos y Música 🙌 Gracias por pasarte. Seguimos por WhatsApp: cuéntame qué evento tienes, la fecha y el sitio." data-audios="" data-textos="Hola, soy Guille, de Grande Eventos y Música. Gracias por pasarte por la web. Cuéntame por WhatsApp qué evento tienes y te preparo algo a tu medida. ¡Un abrazo!|Muy buenas, aquí Guille, de Grande Eventos y Música. Detrás de esta web hay una persona de verdad. Sonido, luces, artistas… lo que necesites. Escríbeme por WhatsApp y lo hablamos."></script>
+<script src="consulta-wa.js" data-api="https://callebotica.com/api/consulta" data-marca="Grande Eventos y Música" data-color="#f2a93b"></script>
+<script src="chat/chat-audio.js" data-wa="34699652218" data-nombre="Guille · GEM" data-foto="chat/guille.jpg" data-color="#f2a93b" data-saludo="¡Hola Guille! Te escribo desde la web de Grande Eventos y Música 👋" data-hola="¡Hola! Soy Guille, de Grande Eventos y Música 🙌 Gracias por pasarte. Seguimos por WhatsApp: cuéntame qué evento tienes, la fecha y el sitio." data-audios="chat/audio/gem-1.m4a|chat/audio/gem-2.m4a" data-textos="Hola, soy Guille, de Grande Eventos y Música. Gracias por pasarte por la web. Cuéntame por WhatsApp qué evento tienes y te preparo algo a tu medida. ¡Un abrazo!|Muy buenas, aquí Guille, de Grande Eventos y Música. Detrás de esta web hay una persona de verdad. Sonido, luces, artistas… lo que necesites. Escríbeme por WhatsApp y lo hablamos."></script>
 <style>
 .bln{display:grid;grid-template-columns:minmax(0,360px) 1fr;gap:40px;align-items:center}
 .blnv{border-radius:var(--r);overflow:hidden;aspect-ratio:9/16;background:#000}
