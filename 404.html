@@ -443,7 +443,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold)}
 </div>
 <div data-page="ferias" hidden>
  <section class="pghero" style="--img:url(media/w_feria_luces.jpg)">
-  <div class="wrap"><a class="back" href="#inicio">← Inicio</a><span class="kick">Ferias, casetas y fiestas mayores</span><h1>Que la caseta suene <em>toda la feria.</em></h1><p class="lead">Equipo instalado antes del alumbrado, asistencia técnica todas las noches y, si quieres, los grupos. Y para los ayuntamientos, las fiestas llave en mano.</p><a class="btn g" href="https://wa.me/34699652218?text=Hola%20GEM%2C%20quiero%20preparar%20la%20caseta%20o%20las%20fiestas%20de%20">Preparar mi feria</a></div>
+  <div class="wrap"><a class="back" href="#inicio">← Inicio</a><span class="kick">Ferias, casetas y fiestas mayores</span><h1>Que la caseta suene <em>toda la feria.</em></h1><p class="lead">Equipo instalado antes del alumbrado, con técnico o sin él y, si quieres, con los grupos. Y para los ayuntamientos, las fiestas llave en mano.</p><a class="btn g" href="https://wa.me/34699652218?text=Hola%20GEM%2C%20quiero%20preparar%20la%20caseta%20o%20las%20fiestas%20de%20">Preparar mi feria</a></div>
  </section>
  <section class="band">
   <div class="wrap">
@@ -590,7 +590,7 @@ const S=[
  {k:'Ferias y casetas',more:'#ferias',img:'w_caseta_bateria',yt:'InEOOtlm9lA',ytcap:'Calle Botica en la caseta Por Chiripa',chip:'w_caseta_bateria',cap:'Noche de feria',
   h:'Una caseta que suene <em>toda la feria.</em>',
   w:'Necesitas que la caseta esté a punto el primer día y que no falle ni una noche. Y si puede ser, con grupos que llenen la pista.',
-  l:['Equipo instalado y probado antes del alumbrado','Iluminación de caseta y asistencia técnica durante toda la feria','Contratamos los grupos y te organizamos el cartel de noches','Un teléfono que responde si algo pasa'],
+  l:['Equipo instalado y probado antes del alumbrado','Iluminación de caseta y, si lo prefieres, técnico para toda la feria','Contratamos los grupos y te organizamos el cartel de noches','Un teléfono que responde si algo pasa'],
   f:'Caseta completa desde',p:'1.000 € + IVA',c:'Preparar mi caseta',m:'Hola GEM, quiero preparar la caseta para la feria de '},
  {k:'Ayuntamientos',more:'#ferias',img:'w_ayuntamiento',chip:'w_plaza_publico',cap:'Escenario frente al ayuntamiento',
   h:'Fiestas mayores <em>llave en mano.</em>',
@@ -628,7 +628,8 @@ const P={
   ['Fiestón','Fiestas grandes y eventos privados','desde 350 €',['Sonido con subgraves','2 micrófonos inalámbricos','Puente de luces y máquina de humo','Mesa para conectar tu música o DJ','Técnico en el montaje y la prueba'],1],
   ['Directo','Para grupos y actuaciones','desde 550 €',['Sonido de directo con subgraves y monitores','Mesa digital y microfonía de instrumentos','Iluminación de escenario','Técnico de sonido toda la actuación']]],
  'Ferias y ayuntamientos':[
-  ['Caseta','Sonido para toda la feria','desde 1.000 €',['Equipo con subgraves instalado y probado','Iluminación de caseta','Asistencia técnica durante la feria','Opción de contratar grupos']],
+  ['Caseta sin técnico','Sonido para toda la feria','desde 1.000 €',['Equipo con subgraves instalado y probado','Iluminación de caseta','Un teléfono que responde si algo falla','Opción de contratar grupos']],
+ ['Caseta con técnico','Sonido y técnico para toda la feria','desde 2.000 €',['Todo lo de la caseta sin técnico','Técnico de sonido durante la feria','Opción de contratar grupos']],
   ['Llave en mano','Fiestas, conciertos y actos culturales','Consultar',['Programación artística','Escenario, sonido e iluminación','Técnicos y coordinación','Documentación técnica para el ayuntamiento']]]};
 const tabs=document.getElementById('tabs'),list=document.getElementById('packlist');
 const show=k=>{[...tabs.children].forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));
@@ -644,7 +645,7 @@ const ex=[['Pantalla LED 4×3 m','Vídeos, fotos y visuales en directo'],['Sonid
 document.getElementById('extras').innerHTML=ex.map(e=>'<div class="ex"><b>'+e[0]+'</b><span>'+e[1]+'</span></div>').join('');
 document.getElementById('extras-bodas').innerHTML=document.getElementById('extras').innerHTML;
 
-const faq=[['¿Con cuánta antelación reservo?','Cuanto antes, sobre todo para sábados de mayo a octubre. Para bodas, lo normal es reservar con 6 a 12 meses. Para fiestas y alquileres sencillos, con 2 o 3 semanas suele bastar.'],['¿Cobráis desplazamiento?','Los primeros 50 km desde Espartinas (Sevilla) están incluidos. A partir de ahí, se suma un importe por kilómetro que verás desglosado en el presupuesto.'],['¿Y si la fiesta se alarga?','Puedes ampliar sobre la marcha. Cada pack tiene un precio fijo por hora extra que te indicamos por escrito en el presupuesto, para que no haya sorpresas.'],['¿Cuánto tardáis en montar?','Entre 1 y 3 horas según el pack. Llegamos con tiempo para montar y probar todo antes de que entren los invitados.'],['¿Trabajáis al aire libre?','Sí. Revisamos antes el espacio, la toma de corriente y el plan B si llueve.'],['¿El técnico se queda durante el evento?','En los packs de boda, directo, feria y llave en mano, sí, de principio a fin. En los alquileres de particulares dejamos el equipo instalado y te explicamos cómo usarlo.']];
+const faq=[['¿Con cuánta antelación reservo?','Cuanto antes, sobre todo para sábados de mayo a octubre. Para bodas, lo normal es reservar con 6 a 12 meses. Para fiestas y alquileres sencillos, con 2 o 3 semanas suele bastar.'],['¿Cobráis desplazamiento?','Los primeros 50 km desde Espartinas (Sevilla) están incluidos. A partir de ahí, se suma un importe por kilómetro que verás desglosado en el presupuesto.'],['¿Y si la fiesta se alarga?','Puedes ampliar sobre la marcha. Cada pack tiene un precio fijo por hora extra que te indicamos por escrito en el presupuesto, para que no haya sorpresas.'],['¿Cuánto tardáis en montar?','Entre 1 y 3 horas según el pack. Llegamos con tiempo para montar y probar todo antes de que entren los invitados.'],['¿Trabajáis al aire libre?','Sí. Revisamos antes el espacio, la toma de corriente y el plan B si llueve.'],['¿El técnico se queda durante el evento?','En los packs de boda, directo y llave en mano, sí, de principio a fin. En las casetas de feria, si eliges la opción con técnico. En los alquileres de particulares dejamos el equipo instalado y te explicamos cómo usarlo.']];
 document.getElementById('faq').innerHTML=faq.map(f=>'<details><summary>'+f[0]+'</summary><p>'+f[1]+'</p></details>').join('');
 
 document.getElementById('f').addEventListener('submit',e=>{
