@@ -15,8 +15,7 @@
 <meta property="og:locale" content="es_ES">
 <meta property="og:image" content="https://grandeem.com/media/g_montaje_salon.jpg">
 <link rel="canonical" href="https://grandeem.com/">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/fuentes/fuentes.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Grande Eventos y Música (GEM)","url":"https://grandeem.com","telephone":"+34657096764","email":"direccion@grandeem.com","address":{"@type":"PostalAddress","addressLocality":"Espartinas","addressRegion":"Sevilla","addressCountry":"ES"},"areaServed":["Sevilla","Huelva","Cádiz","Córdoba","Málaga","Extremadura","España"],"sameAs":["https://www.instagram.com/grandeeventosymusica/","https://www.youtube.com/@GRANDEEVENTOSYMUSICA","https://www.facebook.com/255883201541856"]}</script>
 <style>
 /* VOICE: técnico de escenario con oficio; seguro, cercano, con ganas de fiesta
@@ -151,6 +150,7 @@ header.on{background:rgba(15,14,12,.9);backdrop-filter:blur(12px);border-bottom:
 .pk .sub{color:var(--mut);font-size:14.5px;margin:8px 0 14px;min-height:2.6em}
 .pk .pr{font-stretch:62%;font-weight:900;font-size:48px;line-height:1;white-space:nowrap}
 .pk .pr small{font-stretch:100%;font-size:14px;font-weight:600;color:var(--mut)}
+.pk .iva{display:block;margin-top:6px;font-size:15px;color:var(--ink)}
 .pk ul{list-style:none;padding:0;margin:16px 0 22px;display:grid;gap:8px;font-size:15px}
 .pk li{padding-left:22px;position:relative}
 .pk li::before{content:"";position:absolute;left:0;top:.5em;width:11px;height:6px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
@@ -272,6 +272,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold)}
 .beamx{position:fixed;inset:0;z-index:199;pointer-events:none;background:conic-gradient(from 160deg at 30% -10%,transparent,rgba(255,197,107,.35) 10deg,transparent 22deg),conic-gradient(from 175deg at 72% -10%,transparent,rgba(255,197,107,.3) 10deg,transparent 22deg);mix-blend-mode:screen;animation:bx 2.4s ease-in-out forwards}
 @keyframes bx{0%{opacity:0}20%{opacity:1}100%{opacity:0}}
 #sp{position:fixed;left:16px;bottom:16px;z-index:70;display:flex;align-items:center;gap:10px;background:rgba(15,14,12,.92);border:1px solid var(--line);border-radius:99px;padding:6px 8px 6px 6px;font-size:14px;max-width:calc(100% - 100px)}
+#sp[hidden]{display:none}
 #sp button{width:40px;height:40px;border-radius:50%;border:0;background:var(--gold);color:#16120b;font-weight:900;cursor:pointer;flex:none}
 #sp .c{background:transparent;color:var(--mut);width:32px}
 #sp span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -380,7 +381,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold)}
    <div class="rv-in">
     <span class="kick">Artistas y DJs</span>
     <h2>¿Y la música? <em>También la ponemos.</em></h2>
-    <p class="lead" style="margin-top:18px">Detrás de GEM está Calle Botica: rumba, flamenco pop y versiones en directo para bodas, casetas, plazas y salas. Y si buscas otra cosa, te encontramos al artista o al DJ que encaje con tu público.</p>
+    <p class="lead" style="margin-top:18px">Trabajamos con Calle Botica, una banda de rumba, flamenco pop y versiones en directo para bodas, casetas, plazas y salas. Y si buscas otra cosa, te encontramos al artista o al DJ que encaje con tu público.</p>
     <ul>
      <li><b>Calle Botica</b> · el directo de la casa, para cóctel, barra libre, feria o escenario grande.</li>
      <li><b>DJs</b> · el tuyo, con nuestro equipo, o uno de nuestra cartera.</li>
@@ -392,13 +393,14 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold)}
  </section>
  <section class="band">
   <div class="wrap">
-   <span class="kick">Lo que dicen de nosotros</span>
+   <span class="kick">Lo que dicen de Calle Botica</span>
    <h2>Cinco estrellas. <em>Y la pista llena.</em></h2>
    <div class="revs">
     <figure class="rv rv-in"><div class="st" aria-label="5 estrellas">★★★★★</div><blockquote>A una semana de nuestra boda, el grupo que teníamos nos dio plantón. Guille solucionó mi problema, coordinando con el salón todo y haciendo que nos despreocupásemos. Nuestra boda fue INCREÍBLE.</blockquote><figcaption>Alfonso C. · Google</figcaption></figure>
     <figure class="rv rv-in"><div class="st" aria-label="5 estrellas">★★★★★</div><blockquote>Los contratamos para nuestra boda y fue INCREÍBLE! Animaron muchísimo a todo el mundo. Además súper puntuales, no nos han puesto problema para nada, súper simpáticos.</blockquote><figcaption>Carmen G. · Google</figcaption></figure>
     <figure class="rv rv-in"><div class="st" aria-label="5 estrellas">★★★★★</div><blockquote>¡No podemos estar más contentos de haber contado con ellos en nuestra boda! Desde el primer momento consiguieron crear un ambientazo increíble.</blockquote><figcaption>Paloma B. · Google</figcaption></figure>
    </div>
+   <p class="note">Reseñas de clientes de Calle Botica en Google. <a href="https://www.google.com/maps?cid=2049768386016876325" rel="noopener">Ver todas ↗</a></p>
   </div>
  </section>
  <section class="deal">
@@ -438,7 +440,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold)}
   <div class="wrap">
    <h2>Packs de boda. <em>Precio a la vista.</em></h2>
    <div class="packs" id="packs-bodas" style="margin-top:34px"></div>
-   <p class="note">Precios sin IVA. Te lo confirmamos todo por escrito en tu presupuesto.</p>
+   <p class="note">Precio sin IVA en grande y, debajo, el total con el 21 % de IVA. Te lo confirmamos todo por escrito en tu presupuesto.</p>
    <div class="wink"><img src="media/w_guitarra_morada.jpg" alt="Guitarrista de Calle Botica en directo"><div><b>Un guiño para los novios</b><p>Si a vuestro pack le sumáis Calle Botica en el cóctel o la barra libre, os llevaréis una grata sorpresa. Y el DJ, el que os guste: el vuestro o uno de nuestra cartera.</p></div><a class="btn g" href="https://wa.me/34699652218?text=Hola%20GEM%2C%20queremos%20la%20sorpresa%20de%20Calle%20Botica%20para%20nuestra%20boda.">Quiero la sorpresa</a></div>
    <h3 style="margin-top:50px">Extras para subirlo de nivel</h3>
    <div class="extras" id="extras-bodas"></div>
@@ -451,7 +453,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold)}
  </section>
  <section class="band">
   <div class="wrap">
-   <h2>Así suena <em>una caseta nuestra.</em></h2>
+   <h2>Así se vive <em>una noche de caseta.</em></h2>
    <div class="ytbig rv-in"><button class="yt" data-yt="InEOOtlm9lA" style="background-image:url(media/w_caseta_bateria.jpg)" aria-label="Ver vídeo: Calle Botica en la caseta Por Chiripa"><i></i><b><small>Caseta Por Chiripa</small>Calle Botica, fin de fiesta a reventar</b></button></div>
    <div class="ferias">
     <div class="ytwrap rv-in"><button class="yt" data-yt="HbXJGbdlHnE" style="background-image:url(media/w_feria_luces.jpg)" aria-label="Ver vídeo: Calle Botica en la caseta del Real Círculo de Labradores"><i></i><b><small>Feria de Sevilla 2022</small>Caseta del Real Círculo de Labradores</b></button></div>
@@ -463,12 +465,12 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold)}
   <div class="wrap">
    <h2>Para tu caseta <em>o tu pueblo.</em></h2>
    <div class="packs" id="packs-ferias" style="margin-top:34px"></div>
-   <p class="note">Precios sin IVA. Te lo confirmamos todo por escrito en tu presupuesto.</p>
+   <p class="note">Precio sin IVA en grande y, debajo, el total con el 21 % de IVA. Te lo confirmamos todo por escrito en tu presupuesto.</p>
   </div>
  </section>
 </div>
 <div data-page="directo" hidden>
- <section class="pghero" style="--img:url(media/m_paraguas2.jpg);min-height:62svh"><div class="wrap"><a class="back" href="#inicio">← Inicio</a><span class="kick">En directo</span><h1>Así suena <em>un evento GEM.</em></h1><p class="lead">Sin filtros ni bancos de imágenes: montajes, pruebas y pistas llenas de nuestros últimos eventos.</p></div></section>
+ <section class="pghero" style="--img:url(media/m_paraguas2.jpg);min-height:62svh"><div class="wrap"><a class="back" href="#inicio">← Inicio</a><span class="kick">En directo</span><h1>Así se vive <em>un evento GEM.</em></h1><p class="lead">Sin filtros ni bancos de imágenes: montajes, pruebas y pistas llenas de nuestros eventos.</p></div></section>
  <section class="band" id="directo-top">
   <div class="wrap">
    <div class="bln rv-in">
@@ -483,17 +485,17 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold)}
    <div class="vids" style="margin-top:56px">
     <figure class="vid rv-in" style="margin:0"><video src="media/v_montaje_convento.mp4" poster="media/v_montaje_convento.jpg" autoplay muted loop playsinline></video><figcaption><small>Montaje</small>Así se monta una boda en un convento</figcaption></figure>
     <figure class="vid rv-in" style="margin:0"><video src="media/v_boda.mp4" poster="media/v_boda.jpg" autoplay muted loop playsinline></video><figcaption><small>Boda</small>Directo en el patio</figcaption></figure>
-    <figure class="vid rv-in" style="margin:0"><video src="media/v_trompeta.mp4" poster="media/v_trompeta.jpg" autoplay muted loop playsinline></video><figcaption><small>Cóctel</small>Son cubano con sonido de GEM</figcaption></figure>
+    <figure class="vid rv-in" style="margin:0"><video src="media/v_trompeta.mp4" poster="media/v_trompeta.jpg" autoplay muted loop playsinline></video><figcaption><small>Cóctel</small>Son cubano en el patio</figcaption></figure>
     <figure class="vid rv-in" style="margin:0"><video src="media/v_mosto.mp4" poster="media/v_mosto.jpg" autoplay muted loop playsinline></video><figcaption><small>Sala</small>El Mosto, a reventar</figcaption></figure>
    </div>
    <h3 style="margin-top:56px">En la feria</h3>
-   <p style="color:var(--mut);margin-top:8px">Calle Botica en caseta, con el sonido montado por nosotros.</p>
+   <p style="color:var(--mut);margin-top:8px">Calle Botica en caseta.</p>
    <div class="ferias">
     <div class="ytwrap rv-in"><button class="yt" data-yt="InEOOtlm9lA" style="background-image:url(media/w_caseta_bateria.jpg)" aria-label="Ver vídeo: Calle Botica en Por Chiripa"><i></i><b><small>Caseta Por Chiripa</small>Fin de fiesta a reventar</b></button></div>
     <div class="ytwrap rv-in"><button class="yt" data-yt="HbXJGbdlHnE" style="background-image:url(media/w_feria_luces.jpg)" aria-label="Ver vídeo: Calle Botica en la caseta del Real Círculo de Labradores"><i></i><b><small>Feria de Sevilla 2022</small>Caseta del Real Círculo de Labradores</b></button></div>
    </div>
    <div class="rigs">
-    <figure class="rig rv-in"><img src="media/g_montaje_salon.jpg" alt="Puente de truss con cabezas móviles montado por GEM en un salón" loading="lazy"><figcaption><b>Truss, cabezas móviles y sonido line</b>Producción completa en un salón de bodas</figcaption></figure>
+    <figure class="rig rv-in"><img src="media/g_montaje_salon.jpg" alt="Puente de truss con cabezas móviles montado por GEM en un salón" loading="lazy"><figcaption><b>Truss, cabezas móviles y sonido</b>Producción completa en un salón de bodas</figcaption></figure>
     <figure class="rig rv-in"><img src="media/g_montaje_capilla.jpg" alt="Escenario de GEM montado en un patio de piedra" loading="lazy"><figcaption><b>Escenario listo antes de que llegue nadie</b>Montado, probado y esperando</figcaption></figure>
     <figure class="rig rv-in"><img src="media/g_gem_camiseta.jpg" alt="Técnico de GEM trabajando en un evento" loading="lazy"><figcaption><b>Nuestro técnico, de principio a fin</b>No te dejamos el equipo y nos vamos</figcaption></figure>
    </div>
@@ -511,7 +513,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold)}
   <div class="wrap">
    <div class="tabs" style="margin-top:0" role="tablist" id="tabs"></div>
    <div class="packs" id="packlist" role="tabpanel"></div>
-   <p class="note">Precios sin IVA. Te lo confirmamos todo por escrito en tu presupuesto.</p>
+   <p class="note">Precio sin IVA en grande y, debajo, el total con el 21 % de IVA. Te lo confirmamos todo por escrito en tu presupuesto.</p>
    <h3 style="margin-top:54px">Extras para subirlo de nivel</h3>
    <p style="color:var(--mut);margin-top:8px">Añádelos a cualquier pack. Te pasamos el precio con tu presupuesto.</p>
    <div class="extras" id="extras"></div>
@@ -551,29 +553,30 @@ footer a{text-decoration:none}footer a:hover{color:var(--gold)}
    <div><h4>Dónde</h4><ul><li><a href="/sonido-iluminacion-bodas-sevilla/">Sonido e iluminación para bodas en Sevilla</a></li><li><a href="/dj-bodas-huelva/">DJ para bodas en Huelva</a></li><li>Sonido en Cádiz</li><li>Sonido en Córdoba</li><li>Sonido en Málaga</li><li>Eventos en Extremadura</li></ul></div>
    <div><h4>Contacto</h4><ul><li><a href="tel:+34657096764">657 096 764</a></li><li><a href="mailto:direccion@grandeem.com">direccion@grandeem.com</a></li><li><a href="https://www.instagram.com/grandeeventosymusica/">Instagram</a></li><li><a href="https://www.youtube.com/@GRANDEEVENTOSYMUSICA">YouTube</a></li><li><a href="https://www.facebook.com/255883201541856">Facebook</a></li></ul></div>
   </div>
-  <div class="fbot"><span>© 2026 Grande Eventos y Música</span><span class="row" style="gap:18px"><a href="#aviso-legal">Aviso legal</a><a href="#privacidad">Privacidad</a><a href="#cookies">Cookies</a></span></div>
+  <div class="fbot"><span>© 2027 Grande Eventos y Música</span><span class="row" style="gap:18px"><a href="#aviso-legal">Aviso legal</a><a href="#privacidad">Privacidad</a><a href="#cookies">Cookies</a><button type="button" data-cookies>Cambiar cookies</button></span></div>
  </div>
 </footer>
 
 <a class="wa" href="https://wa.me/34699652218" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.5 4.9 2 .9 2.8.9 3.8.8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.4z"/></svg></a>
-<div class="legal" id="aviso-legal"><article><a class="x" href="#inicio">Cerrar ✕</a><h2>Aviso legal</h2><p>Última actualización: noviembre de 2026</p>
-<h3>1. Datos del titular</h3><p>En cumplimiento del artículo 10 de la Ley 34/2002, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se informa de los datos del titular de este sitio web: Titular: Guillermo Grande Gil. Nombre comercial: Grande Eventos y Música (GEM). Localidad: Espartinas (Sevilla). Correo electrónico: direccion@grandeem.com. Teléfono: 657 096 764. Actividad: producción técnica y artística de eventos, alquiler y venta de equipos de sonido, iluminación y estructuras, y contratación de artistas.</p>
-<h3>2. Objeto y aceptación</h3><p>Este aviso regula el acceso y uso del sitio web grandeem.com (en adelante, «la web»). Navegar por la web atribuye la condición de usuario e implica la aceptación de este aviso legal, de la política de privacidad y de la política de cookies vigentes en cada momento.</p>
-<h3>3. Uso de la web</h3><p>El usuario se compromete a hacer un uso adecuado de la web y de sus contenidos, conforme a la ley, la buena fe y el orden público, y a no emplearla para actividades ilícitas, ni para dañar los sistemas de GEM o de terceros, ni para introducir virus o cualquier otro elemento que pueda causar daños.</p>
-<h3>4. Propiedad intelectual e industrial</h3><p>Los textos, fotografías, vídeos, diseños, logotipos, la marca «Grande Eventos y Música», el logotipo GEM y el resto de contenidos de la web son titularidad de GEM o de terceros que han autorizado su uso. Queda prohibida su reproducción, distribución, comunicación pública o transformación, total o parcial, sin autorización expresa y por escrito. Las marcas de terceros que aparecen en la web pertenecen a sus respectivos titulares.</p>
-<h3>5. Responsabilidad</h3><p>GEM trabaja para que la información de la web sea correcta y esté actualizada, pero no garantiza la ausencia de errores ni la disponibilidad continua de la web. Los precios, packs y condiciones publicados son orientativos: lo que vincula a las partes es el presupuesto aceptado por escrito. GEM no responde de los daños derivados de un mal uso de la web, ni de interrupciones o fallos técnicos ajenos a su control.</p>
-<h3>6. Enlaces</h3><p>La web contiene enlaces a sitios de terceros (redes sociales, WhatsApp, plataformas de venta de entradas, etc.). GEM no controla esos sitios ni responde de sus contenidos o de sus políticas. Si detectas un enlace a contenidos ilícitos, avísanos en direccion@grandeem.com y lo retiraremos.</p>
-<h3>7. Legislación aplicable</h3><p>Este aviso se rige por la legislación española. Para cualquier controversia, las partes se someten a los juzgados y tribunales que correspondan conforme a la ley. Si el usuario es consumidor, serán competentes los de su domicilio.</p></article></div><div class="legal" id="privacidad"><article><a class="x" href="#inicio">Cerrar ✕</a><h2>Privacidad</h2><p>Última actualización: noviembre de 2026. Esta política explica cómo tratamos tus datos personales, conforme al Reglamento (UE) 2016/679 (RGPD) y a la Ley Orgánica 3/2018 de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD).</p>
-<h3>1. Responsable del tratamiento</h3><p>Guillermo Grande Gil (Grande Eventos y Música, GEM) · Espartinas (Sevilla) · direccion@grandeem.com · 657 096 764.</p>
-<h3>2. Qué datos tratamos</h3><p>Datos de contacto que nos facilitas: nombre, teléfono, correo electrónico. Datos de tu evento: fecha, lugar, número de invitados y necesidades. Datos de contratación y facturación: NIF, dirección y datos de pago, si contratas. Imágenes y vídeos de los eventos en los que trabajamos (ver punto 8). No pedimos datos especialmente protegidos. Si nos escribes en nombre de otra persona, garantizas que le has informado y que está de acuerdo.</p>
-<h3>3. Para qué los usamos y con qué base legal</h3><p>Responder a tus consultas y preparar presupuestos: aplicación de medidas precontractuales a petición tuya (art. 6.1.b RGPD). Prestar el servicio contratado, coordinar el evento y facturar: ejecución del contrato (art. 6.1.b) y cumplimiento de obligaciones legales fiscales y contables (art. 6.1.c). Enviarte novedades y ofertas de GEM: solo con tu consentimiento (art. 6.1.a), que puedes retirar cuando quieras. Defender nuestros derechos ante reclamaciones: interés legítimo (art. 6.1.f).</p>
-<h3>4. Cuánto tiempo los guardamos</h3><p>Las consultas sin contratación, hasta un año después del último contacto. Los datos de clientes, mientras dure la relación y, después, durante los plazos legales (6 años para documentación mercantil y 4 años para la fiscal, como norma general). Los datos para novedades, hasta que retires el consentimiento.</p>
-<h3>5. A quién se comunican</h3><p>No vendemos ni cedemos tus datos. Solo acceden a ellos, en lo necesario, proveedores que nos prestan servicios con contrato de encargo de tratamiento: alojamiento web, correo electrónico (Zoho), el envío del formulario de contacto (FormSubmit), mensajería (WhatsApp), la plataforma de venta de entradas cuando compras una, y nuestra asesoría fiscal y contable. También a administraciones públicas cuando la ley lo exija. Si contratas a un artista o colaborador a través de GEM, le facilitaremos los datos imprescindibles para la actuación.</p>
-<h3>6. Transferencias internacionales</h3><p>Algunos proveedores (por ejemplo, Meta/WhatsApp o Google) pueden tratar datos fuera del Espacio Económico Europeo. Lo hacen con las garantías previstas por el RGPD, como el Marco de Privacidad de Datos UE-EE. UU. o las cláusulas contractuales tipo de la Comisión Europea.</p>
-<h3>7. Tus derechos</h3><p>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad, y retirar tu consentimiento en cualquier momento, escribiendo a direccion@grandeem.com e indicando qué derecho ejerces. Si consideras que no hemos atendido bien tu solicitud, puedes reclamar ante la Agencia Española de Protección de Datos (www.aepd.es).</p>
-<h3>8. Fotografías y vídeos de los eventos</h3><p>GEM puede grabar y fotografiar sus montajes y actuaciones para mostrar su trabajo en la web y en redes sociales. Lo hacemos priorizando planos del montaje, del escenario y del ambiente general, y sin difundir imágenes en las que una persona sea la protagonista sin su consentimiento. El cliente informa a sus invitados de esta posibilidad. Si apareces en alguna publicación y quieres que la retiremos, escríbenos a direccion@grandeem.com y lo haremos.</p>
-<h3>9. Menores</h3><p>La web no está dirigida a menores de 14 años. Si eres menor de esa edad, no nos envíes datos sin el consentimiento de tus padres o tutores.</p>
-<h3>10. Seguridad</h3><p>Aplicamos medidas técnicas y organizativas adecuadas para proteger tus datos frente a pérdidas, accesos no autorizados o usos indebidos.</p></article></div><div class="legal" id="cookies"><article><a class="x" href="#inicio">Cerrar ✕</a><h2>Cookies</h2><p>Última actualización: noviembre de 2026</p><p>Las cookies son pequeños archivos que una web guarda en tu navegador. Según el artículo 22.2 de la LSSI-CE y la Guía sobre el uso de las cookies de la AEPD, solo pueden instalarse cookies que no sean técnicas si tú lo aceptas.</p><p>Esta web no instala cookies de analítica, de publicidad ni de redes sociales. Los botones de Instagram, YouTube, Facebook y WhatsApp son enlaces: al pulsarlos sales a esas plataformas, que aplican sus propias políticas de cookies y privacidad.</p><p>Las fuentes tipográficas se cargan desde Google Fonts. Si en el futuro añadimos analítica o contenido incrustado de redes, te pediremos permiso antes con un aviso con los botones «Aceptar», «Rechazar» y «Configurar», al mismo nivel.</p></article></div>
+<div class="legal" id="aviso-legal"><article><a class="x" href="#inicio">Cerrar ✕</a><h2>Aviso legal</h2><p>Última actualización: enero de 2027</p>
+<h3>Quién está detrás</h3><p>Guillermo Grande Gil, con el nombre comercial Grande Eventos y Música (GEM). Espartinas (Sevilla). Correo: direccion@grandeem.com. Teléfono: 657 096 764. Actividad: producción de eventos, alquiler de sonido, iluminación y escenario, y contratación de artistas.</p>
+<h3>Precios</h3><p>Los precios de la web indican el importe sin IVA y el total con IVA. El desplazamiento a más de 50 km de Espartinas se suma aparte. El precio definitivo es el del presupuesto que aceptes por escrito.</p>
+<h3>Fotos, vídeos y textos</h3><p>Son de GEM o se usan con permiso. Si quieres utilizar alguno, pídenoslo antes.</p>
+<h3>Ley aplicable</h3><p>Se aplica la ley española. Si eres consumidor, puedes acudir a los juzgados de tu domicilio.</p></article></div>
+<div class="legal" id="privacidad"><article><a class="x" href="#inicio">Cerrar ✕</a><h2>Privacidad</h2><p>Última actualización: enero de 2027</p>
+<h3>Responsable</h3><p>Guillermo Grande Gil (Grande Eventos y Música, GEM) · Espartinas (Sevilla) · direccion@grandeem.com · 657 096 764.</p>
+<h3>Qué datos usamos y para qué</h3><p>Tu nombre, tu teléfono y lo que nos cuentes del evento, para contestarte y prepararte el presupuesto. Si nos contratas, también los datos de facturación, para prestar el servicio y cumplir con Hacienda. No te mandamos publicidad.</p>
+<h3>Por qué podemos usarlos</h3><p>Porque nos pides un presupuesto (art. 6.1.b del RGPD), porque nos das tu permiso al marcar la casilla (art. 6.1.a) y, si contratas, por el contrato y las obligaciones fiscales (art. 6.1.b y c).</p>
+<h3>Qué pasa al enviar el formulario o abrir WhatsApp</h3><p>Guardamos la consulta en una base de datos de Cloudflare, junto con la web de origen, el botón usado y el país de la conexión. Del formulario recibimos además una copia por correo mediante FormSubmit. Esto ocurre aunque después no mandes el mensaje en WhatsApp. Si no quieres dejar tus datos en la web, puedes escribirnos o llamarnos directamente.</p>
+<h3>Quién más los ve</h3><p>No los vendemos. Los tratan por nosotros los servicios que usamos para trabajar: Cloudflare, FormSubmit, el correo, WhatsApp y la aplicación donde llevamos la agenda. Si contratas, también la asesoría y los técnicos o artistas del evento, solo con lo necesario. Algunos de estos servicios pueden tratar datos fuera de la Unión Europea, con las garantías que exige el RGPD.</p>
+<h3>Cuánto tiempo</h3><p>Si no contratas, hasta un año después del último contacto. Si contratas, los años que exige la ley.</p>
+<h3>Tus derechos</h3><p>Puedes pedir ver, corregir, borrar o llevarte tus datos, limitar u oponerte a su uso y retirar tu permiso escribiendo a direccion@grandeem.com. Si no quedas conforme, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
+<h3>Fotos y vídeos de los eventos</h3><p>Si sales en una foto o un vídeo nuestro y quieres que lo quitemos, escríbenos y lo quitamos.</p></article></div>
+<div class="legal" id="cookies"><article><a class="x" href="#inicio">Cerrar ✕</a><h2>Cookies</h2><p>Última actualización: enero de 2027</p>
+<h3>Estadísticas: solo si aceptas</h3><p>Usamos Metricool para saber cuántas visitas tiene la web y de dónde vienen. No se carga hasta que pulsas «Aceptar». Guardamos tu elección un año.</p>
+<h3>Vídeos de YouTube: solo si los pones</h3><p>El vídeo se carga cuando le das al play. En ese momento YouTube puede usar sus propias cookies.</p>
+<h3>Lo imprescindible</h3><p>Tu navegador recuerda que ya has visto la bienvenida, tu nombre si has abierto WhatsApp desde la web (hasta que cierras la pestaña) y lo que elegiste en este aviso.</p>
+<p><button type="button" data-cookies>Cambiar mi elección</button></p></article></div>
 
 <script>
 {
@@ -585,17 +588,17 @@ const S=[
   h:'Que vuestra boda <em>se recuerde por la fiesta.</em>',
   w:'Queréis que se oiga cada palabra de la ceremonia, que el cóctel tenga ambiente y que la barra libre no se vacíe hasta el final. Y queréis no tener que preocuparos de nada.',
   l:['Sonido de ceremonia, cóctel, banquete y barra libre con un solo proveedor','Coordinamos horarios y montaje con vuestra finca o salón','Directo, DJ, luces, humo, fuego frío y pantalla LED si los queréis','Técnico de principio a fin y todo probado antes de que entren los invitados'],
-  f:'Packs de boda desde',p:'1.600 € + IVA',c:'Consultar nuestra fecha',m:'Hola GEM, nos casamos y queremos consultar nuestra fecha: '},
+  f:'Packs de boda desde',p:'1.600 € + IVA',i:'1.936 € con IVA',c:'Consultar nuestra fecha',m:'Hola GEM, nos casamos y queremos consultar nuestra fecha: '},
  {k:'Fiestas privadas',img:'m_lleno3',chip:'m_lleno3',cap:'Fiesta privada a tope',
   h:'Tu casa, tu finca o tu local. <em>Convertidos en la mejor fiesta.</em>',
   w:'Cumpleaños, comuniones, aniversarios o la fiesta del año. Quieres que suene bien, que haya luces y que tus invitados no se quieran ir.',
   l:['Llevamos, montamos y recogemos: tú no tocas un cable','Sonido con subgrave, micrófonos y luces de fiesta','Conecta tu música o tráete a tu DJ; o te ponemos el nuestro','Con técnico o con el equipo instalado y explicado, como prefieras'],
-  f:'Packs para particulares desde',p:'150 € + IVA',c:'Quiero mi fiesta',m:'Hola GEM, quiero organizar una fiesta privada el día '},
+  f:'Packs para particulares desde',p:'150 € + IVA',i:'181,50 € con IVA',c:'Quiero mi fiesta',m:'Hola GEM, quiero organizar una fiesta privada el día '},
  {k:'Ferias y casetas',more:'#ferias',img:'w_caseta_bateria',yt:'InEOOtlm9lA',ytcap:'Calle Botica en la caseta Por Chiripa',chip:'w_caseta_bateria',cap:'Noche de feria',
   h:'Una caseta que suene <em>toda la feria.</em>',
   w:'Necesitas que la caseta esté a punto el primer día y que no falle ni una noche. Y si puede ser, con grupos que llenen la pista.',
   l:['Equipo instalado y probado antes del alumbrado','Iluminación de caseta y, si lo prefieres, técnico para toda la feria','Contratamos los grupos y te organizamos el cartel de noches','Un teléfono que responde si algo pasa'],
-  f:'Caseta completa desde',p:'1.000 € + IVA',c:'Preparar mi caseta',m:'Hola GEM, quiero preparar la caseta para la feria de '},
+  f:'Caseta completa desde',p:'1.000 € + IVA',i:'1.210 € con IVA',c:'Preparar mi caseta',m:'Hola GEM, quiero preparar la caseta para la feria de '},
  {k:'Ayuntamientos',more:'#ferias',img:'w_ayuntamiento',chip:'w_plaza_publico',cap:'Escenario frente al ayuntamiento',
   h:'Fiestas mayores <em>llave en mano.</em>',
   w:'Buscas a alguien que resuelva el escenario, el sonido, las luces y el cartel, con la documentación en regla y sin sustos el día grande.',
@@ -615,11 +618,12 @@ const chips=document.getElementById('chips'),seg=document.getElementById('seg');
 chips.innerHTML=S.map((s,i)=>'<button class="chip" role="tab" data-i="'+i+'"><img src="media/'+s.chip+'.jpg" alt="">'+s.k+'</button>').join('');
 const pick=i=>{const s=S[i];
  [...chips.children].forEach((b,j)=>b.setAttribute('aria-selected',j===i));
- seg.innerHTML='<div class="ph">'+(s.yt?'<button class="yt" data-yt="'+s.yt+'" style="background-image:url(media/'+s.img+'.jpg)" aria-label="Ver vídeo: '+s.ytcap+'"><i></i><b><small>Vídeo</small>'+s.ytcap+'</b></button>':'<img src="media/'+s.img+'.jpg" alt="'+s.cap+'"><span>'+s.cap+'</span>')+'</div><div class="tx"><h3>'+s.h+'</h3><p class="want">'+s.w+'</p><ul>'+s.l.map(x=>'<li>'+x+'</li>').join('')+'</ul><div class="from"><div><small>'+s.f+'</small><strong>'+s.p+'</strong></div><div class="row" style="align-items:center"><a class="btn g" href="'+WA(s.m)+'">'+s.c+'</a>'+(s.more?'<a href="'+s.more+'" style="color:var(--gold);font-weight:800;text-decoration:none">Ver más →</a>':'')+'</div></div></div>';
+ seg.innerHTML='<div class="ph">'+(s.yt?'<button class="yt" data-yt="'+s.yt+'" style="background-image:url(media/'+s.img+'.jpg)" aria-label="Ver vídeo: '+s.ytcap+'"><i></i><b><small>Vídeo</small>'+s.ytcap+'</b></button>':'<img src="media/'+s.img+'.jpg" alt="'+s.cap+'"><span>'+s.cap+'</span>')+'</div><div class="tx"><h3>'+s.h+'</h3><p class="want">'+s.w+'</p><ul>'+s.l.map(x=>'<li>'+x+'</li>').join('')+'</ul><div class="from"><div><small>'+s.f+'</small><strong>'+s.p+'</strong>'+(s.i?'<small>'+s.i+'</small>':'')+'</div><div class="row" style="align-items:center"><a class="btn g" href="'+WA(s.m)+'">'+s.c+'</a>'+(s.more?'<a href="'+s.more+'" style="color:var(--gold);font-weight:800;text-decoration:none">Ver más →</a>':'')+'</div></div></div>';
 };
 chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)pick(+b.dataset.i)});
 pick(0);
 
+const conIva=t=>{const m=t.match(/[\d.]+/);return m?'<small class="iva">'+(/desde/.test(t)?'Desde ':'')+(Math.round(+m[0].replace(/\./g,'')*121)/100).toLocaleString('es-ES',{useGrouping:'always',minimumFractionDigits:+m[0].replace(/\./g,'')*121%100?2:0})+' € con IVA</small>':''};
 const P={
  'Bodas':[
   ['Prende','DJ y luces para la barra libre','1.600 €',['5 horas de DJ profesional','2 altavoces de 15" + 2 subgraves','Cabina de DJ y micrófono','Puente de luces con efectos y mesa DMX','Máquina de humo','Técnico de principio a fin']],
@@ -637,11 +641,11 @@ const P={
   ['Llave en mano','Fiestas, conciertos y actos culturales','Consultar',['Programación artística','Escenario, sonido e iluminación','Técnicos y coordinación','Documentación técnica para el ayuntamiento']]]};
 const tabs=document.getElementById('tabs'),list=document.getElementById('packlist');
 const show=k=>{[...tabs.children].forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));
- list.innerHTML=P[k].map(p=>'<article class="pk'+(p[4]?' top':'')+'">'+(p[4]?'<span class="bd">El más pedido</span>':'')+'<h3>'+p[0]+'</h3><div class="sub">'+p[1]+'</div><div class="pr">'+p[2]+(p[2]==='Consultar'?'':' <small>+ IVA</small>')+'</div><ul>'+p[3].map(i=>'<li>'+i+'</li>').join('')+'</ul><a class="btn g" href="'+WA('Hola GEM, me interesa el pack '+p[0]+'. Mi evento es el día ')+'">Lo quiero</a></article>').join('');};
+ list.innerHTML=P[k].map(p=>'<article class="pk'+(p[4]?' top':'')+'">'+(p[4]?'<span class="bd">Nuestra recomendación</span>':'')+'<h3>'+p[0]+'</h3><div class="sub">'+p[1]+'</div><div class="pr">'+p[2]+(p[2]==='Consultar'?'':' <small>+ IVA</small>')+'</div>'+conIva(p[2])+'<ul>'+p[3].map(i=>'<li>'+i+'</li>').join('')+'</ul><a class="btn g" href="'+WA('Hola GEM, me interesa el pack '+p[0]+'. Mi evento es el día ')+'">Lo quiero</a></article>').join('');};
 tabs.innerHTML=Object.keys(P).map(k=>'<button role="tab" data-k="'+k+'">'+k+'</button>').join('');
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.k)});
 show('Bodas');
-const card=p=>'<article class="pk'+(p[4]?' top':'')+'">'+(p[4]?'<span class="bd">El más pedido</span>':'')+'<h3>'+p[0]+'</h3><div class="sub">'+p[1]+'</div><div class="pr">'+p[2]+(p[2]==='Consultar'?'':' <small>+ IVA</small>')+'</div><ul>'+p[3].map(i=>'<li>'+i+'</li>').join('')+'</ul><a class="btn g" href="'+WA('Hola GEM, me interesa el pack '+p[0]+'. Mi evento es el día ')+'">Lo quiero</a></article>';
+const card=p=>'<article class="pk'+(p[4]?' top':'')+'">'+(p[4]?'<span class="bd">Nuestra recomendación</span>':'')+'<h3>'+p[0]+'</h3><div class="sub">'+p[1]+'</div><div class="pr">'+p[2]+(p[2]==='Consultar'?'':' <small>+ IVA</small>')+'</div>'+conIva(p[2])+'<ul>'+p[3].map(i=>'<li>'+i+'</li>').join('')+'</ul><a class="btn g" href="'+WA('Hola GEM, me interesa el pack '+p[0]+'. Mi evento es el día ')+'">Lo quiero</a></article>';
 document.getElementById('packs-bodas').innerHTML=P['Bodas'].map(card).join('');
 document.getElementById('packs-ferias').innerHTML=P['Ferias y ayuntamientos'].map(card).join('');
 
@@ -684,7 +688,7 @@ const intro=document.getElementById('intro'),iq=document.getElementById('iq'),ik
 const au=new Audio('media/intro.mp3');au.preload='auto';let noAu=false;au.addEventListener('error',()=>{noAu=true;const x=document.getElementById('sp');if(x)x.remove()});
 let seen=false;try{seen=sessionStorage.getItem('gem_intro')==='1'}catch(e){}
 if(seen||location.hash&&location.hash!=='#inicio')intro.remove();
-const flash=n=>{for(let k=0;k<n;k++)setTimeout(()=>{const f=document.createElement('div');f.className='strobe';document.body.appendChild(f);setTimeout(()=>f.remove(),170)},k*140)};
+const flash=n=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;/* como mucho dos destellos por segundo */for(let k=0;k<Math.min(n,2);k++)setTimeout(()=>{const f=document.createElement('div');f.className='strobe';document.body.appendChild(f);setTimeout(()=>f.remove(),170)},k*500)};
 const ripple=()=>{if(!spk)return;const r=[...spk.querySelectorAll('.rip')].find(x=>!x.classList.contains('go'));if(!r)return;r.classList.add('go');setTimeout(()=>r.classList.remove('go'),900)};
 let pump=null,ctx=null,an=null;
 const startPump=()=>{let last=0,data=null;
@@ -726,10 +730,10 @@ document.addEventListener('click',e=>{const b=e.target.closest('.yt');if(!b)retu
 document.querySelectorAll('video').forEach(v=>{v.muted=true;const p=v.play();if(p)p.catch(()=>{})});
 }
 </script>
-<script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"fe7a60253cedd0d3e83b2f0c61f7e66e"})});</script>
+<script src="/cookies.js" data-metricool="fe7a60253cedd0d3e83b2f0c61f7e66e" data-color="#f2a93b" data-info="/#cookies"></script>
 <style>.wa{display:none!important}</style>
 <script src="consulta-wa.js" data-api="https://callebotica.com/api/consulta" data-marca="Grande Eventos y Música" data-color="#f2a93b"></script>
-<script src="chat/chat-audio.js" data-wa="34699652218" data-nombre="Guille · GEM" data-foto="chat/guille.jpg" data-color="#f2a93b" data-saludo="¡Hola Guille! Te escribo desde la web de Grande Eventos y Música 👋" data-hola="¡Hola! Soy Guille, de Grande Eventos y Música 🙌 Gracias por pasarte. Seguimos por WhatsApp: cuéntame qué evento tienes, la fecha y el sitio." data-audios="chat/audio/gem-1.m4a|chat/audio/gem-2.m4a" data-textos="Hola, soy Guille, de Grande Eventos y Música. Gracias por pasarte por la web. Cuéntame por WhatsApp qué evento tienes y te preparo algo a tu medida. ¡Un abrazo!|Muy buenas, aquí Guille, de Grande Eventos y Música. Detrás de esta web hay una persona de verdad. Sonido, luces, artistas… lo que necesites. Escríbeme por WhatsApp y lo hablamos."></script>
+<script src="chat/chat-audio.js?v=3" data-wa="34699652218" data-nombre="Guille · GEM" data-foto="chat/guille.jpg" data-color="#f2a93b" data-saludo="¡Hola Guille! Te escribo desde la web de Grande Eventos y Música 👋" data-hola="¡Hola! Soy Guille, de Grande Eventos y Música 🙌 Gracias por pasarte. Seguimos por WhatsApp: cuéntame qué evento tienes, la fecha y el sitio." data-audios="chat/audio/gem-1.m4a|chat/audio/gem-2.m4a" data-textos="Hola, soy Guille, de Grande Eventos y Música. Gracias por pasarte por la web. Cuéntame por WhatsApp qué evento tienes y te preparo algo a tu medida. ¡Un abrazo!|Muy buenas, aquí Guille, de Grande Eventos y Música. Detrás de esta web hay una persona de verdad. Sonido, luces, artistas… lo que necesites. Escríbeme por WhatsApp y lo hablamos."></script>
 <style>
 .bln{display:grid;grid-template-columns:minmax(0,360px) 1fr;gap:40px;align-items:center}
 .blnv{border-radius:var(--r);overflow:hidden;aspect-ratio:9/16;background:#000}
