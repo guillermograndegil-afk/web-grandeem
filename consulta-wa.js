@@ -19,10 +19,10 @@
   .cw-caja input[type=text],.cw-caja input[type=tel],.cw-caja input[type=date]{width:100%;box-sizing:border-box;padding:11px;border:1px solid #bbb;border-radius:10px;font:15px system-ui,sans-serif;background:#fff;color:#222;margin:0;color-scheme:light}
   .cw-caja input[type=checkbox]{appearance:auto;-webkit-appearance:checkbox;width:18px;height:18px;min-width:0;flex:none;margin:1px 0 0;padding:0;background:none;border:0}
   .cw-caja .cw-ok{display:flex;gap:8px;align-items:flex-start;font-weight:400;font-size:12px;color:#555;margin-top:12px}
-  .cw-caja .cw-ok a{color:${COLOR}}
+  .cw-caja .cw-ok a{color:#222;text-decoration:underline}
   .cw-caja .cw-err{color:#b00020;font-size:13px;min-height:18px;margin-top:8px}
-  .cw-caja button[type=submit]{width:100%;margin-top:6px;padding:13px;border:0;border-radius:10px;background:#25d366;color:#fff;font:700 16px system-ui,sans-serif;cursor:pointer}
-  .cw-caja .cw-sin,.cw-caja .cw-x{background:none;border:0;color:#777;font-size:12px;text-decoration:underline;cursor:pointer;padding:8px 0 0;display:block;margin:0 auto}
+  .cw-caja button[type=submit]{width:100%;margin-top:6px;padding:13px;border:0;border-radius:10px;background:#25d366;color:#06240f;font:700 16px system-ui,sans-serif;cursor:pointer}
+  .cw-caja .cw-sin,.cw-caja .cw-x{background:none;border:0;color:#555;font-size:13px;text-decoration:underline;cursor:pointer;padding:8px 0 0;display:block;margin:0 auto}
   .cw-caja .cw-x{position:absolute;top:10px;right:12px;text-decoration:none;font-size:20px;padding:4px;margin:0;width:auto}`;
 
   const leer = () => { try { return JSON.parse(sessionStorage.getItem(GUARDADO) || 'null'); } catch (e) { return null; } };
@@ -127,10 +127,18 @@
     const f = fondo.querySelector('form'), $ = id => f.querySelector('#' + id), err = f.querySelector('.cw-err');
     let cerrado = false;
     const apuntar = () => { borrador = { nombre: $('cw-nom').value, telefono: $('cw-tel').value, fecha: $('cw-fecha').value }; };
-    const cerrar = () => { apuntar(); cerrado = true; fondo.remove(); };
+    const cerrar = () => { apuntar(); cerrado = true; fondo.remove(); a.focus({ preventScroll: true }); };
     $('cw-nom').value = borrador.nombre || ''; $('cw-tel').value = borrador.telefono || ''; $('cw-fecha').value = borrador.fecha || '';
     $('cw-nom').focus();
     fondo.addEventListener('click', e => { if (e.target === fondo) cerrar(); });
+    // Con el teclado: Escape cierra y el tabulador no se sale de la ventana.
+    fondo.addEventListener('keydown', e => {
+      if (e.key === 'Escape') return cerrar();
+      if (e.key !== 'Tab') return;
+      const t = [...f.querySelectorAll('button,input,a')].filter(x => !x.disabled && x.tabIndex >= 0);
+      const fin = e.shiftKey ? t[0] : t[t.length - 1];
+      if (document.activeElement === fin) { e.preventDefault(); (e.shiftKey ? t[t.length - 1] : t[0]).focus(); }
+    });
     f.querySelector('.cw-x').onclick = cerrar;
     f.querySelector('.cw-sin').onclick = () => { cerrar(); abrir(a.href); };
     // Al leer la privacidad se aparta la ventana y, al salir de ella, vuelve con lo escrito.
