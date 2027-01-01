@@ -17,17 +17,22 @@
   .tt:has(.emb){background:#1b1715}.tt blockquote:has(+.emb){display:none!important}`;
   const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
+  let eleccionTemporal = null, sinGuardar = false;
   const leer = () => {
+    if (sinGuardar) return eleccionTemporal;
     try { const v = JSON.parse(localStorage.getItem(GUARDADO)); return v && Date.now() - v.fecha < DIAS * 864e5 ? v.acepta : null; } catch (e) { return null; }
   };
-  const guardar = acepta => { try { localStorage.setItem(GUARDADO, JSON.stringify({ acepta, fecha: Date.now() })); } catch (e) {} };
+  const guardar = acepta => {
+    eleccionTemporal = acepta;
+    try { localStorage.setItem(GUARDADO, JSON.stringify({ acepta, fecha: Date.now() })); sinGuardar = false; } catch (e) { sinGuardar = true; }
+  };
 
-  let medido = false;
+  let medido = false, scriptMetricool = null;
   function medir() {
     if (medido || !d.metricool) return; medido = true;
-    const s = document.createElement('script'); s.src = 'https://tracker.metricool.com/resources/be.js';
-    s.onload = () => { if (window.beTracker) window.beTracker.t({ hash: d.metricool }); };
-    document.head.appendChild(s);
+    scriptMetricool = document.createElement('script'); scriptMetricool.src = 'https://tracker.metricool.com/resources/be.js';
+    scriptMetricool.onload = () => { if (leer() === true && window.beTracker) window.beTracker.t({ hash: d.metricool }); };
+    document.head.appendChild(scriptMetricool);
   }
   // Al retirar el permiso se borran las cookies de esta web y se recarga sin estadísticas.
   function borrar() {
@@ -37,19 +42,38 @@
       ['', ';domain=' + location.hostname, ';domain=.' + dominio].forEach(x => { document.cookie = n + '=;path=/;max-age=0' + x; });
     });
   }
+  function retirar() {
+    if (!medido) return;
+    if (scriptMetricool) { scriptMetricool.onload = null; scriptMetricool.remove(); }
+    borrar(); location.reload();
+  }
+  window.addEventListener('storage', e => {
+    if (e.key !== GUARDADO && e.key !== null) return;
+    sinGuardar = false;
+    if (leer() !== true) retirar();
+  });
 
   let caja = null;
+  const leyendo = () => document.getElementById(location.hash.slice(1))?.classList.contains('legal');
   function preguntar(enfocar) {
-    if (caja) return;
+    if (caja) { caja.hidden = false; if (enfocar) caja.querySelector('button').focus(); return; }
     caja = document.createElement('section'); caja.className = 'ck'; caja.setAttribute('aria-label', 'Cookies');
     caja.innerHTML = `<p>Si te parece bien, usamos Metricool para saber cuánta gente visita la web. Si no, la web funciona igual. <a href="${d.info || '/#cookies'}">Más información</a></p>
       <div><button type="button" data-no>Rechazar</button><button type="button" data-si>Aceptar</button></div>`;
     const cerrar = () => { caja.remove(); caja = null; };
-    caja.querySelector('[data-no]').onclick = () => { guardar(false); cerrar(); if (medido) { borrar(); location.reload(); } };
+    caja.querySelector('a').onclick = () => { caja.hidden = true; };
+    caja.querySelector('[data-no]').onclick = () => { guardar(false); cerrar(); retirar(); };
     caja.querySelector('[data-si]').onclick = () => { guardar(true); cerrar(); medir(); };
     document.body.appendChild(caja);
+    caja.hidden = !enfocar && !!leyendo();
     if (enfocar) caja.querySelector('button').focus();
   }
+  window.addEventListener('hashchange', () => {
+    if (caja && caja.hidden && !leyendo()) {
+      if (leer() === null) caja.hidden = false;
+      else { caja.remove(); caja = null; }
+    }
+  });
   // No se tapa la bienvenida: el aviso sale al entrar en la web. Hasta entonces no se mide nada.
   function esperar() {
     const portada = document.querySelector('#intro,#cd');
@@ -72,7 +96,6 @@
     b.replaceWith(f);
   });
 
-  const eleccion = leer();
-  const empezar = () => { if (eleccion === true) medir(); else if (eleccion === null) esperar(); };
+  const empezar = () => { const eleccion = leer(); if (eleccion === true) medir(); else if (eleccion === null) esperar(); };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', empezar); else empezar();
 })();
