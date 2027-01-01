@@ -134,7 +134,10 @@
     f.querySelector('.cw-x').onclick = cerrar;
     f.querySelector('.cw-sin').onclick = () => { cerrar(); abrir(a.href); };
     // Al leer la privacidad se aparta la ventana y, al salir de ella, vuelve con lo escrito.
-    f.querySelector('a[href="#privacidad"]').onclick = () => {
+    // En las páginas que no llevan el texto de privacidad, se abre el de la portada en otra pestaña.
+    const priv = f.querySelector('a[href="#privacidad"]');
+    if (location.pathname !== '/' && !document.getElementById('privacidad') && !document.querySelector('[data-page="privacidad"]')) { priv.href = '/#privacidad'; priv.target = '_blank'; }
+    else priv.onclick = () => {
       if (enviar.disabled) return false;
       cerrar();
       const volver = () => {
