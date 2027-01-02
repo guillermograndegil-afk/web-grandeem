@@ -1,20 +1,20 @@
 /* Aviso de cookies y contenido de terceros (01/01/2027).
    - Metricool (estadísticas) solo se carga si la persona acepta.
    - YouTube, TikTok y Spotify se cargan uno a uno, cuando se pulsa su botón.
-   Uso: <script src="/cookies.js" data-metricool="CLAVE" data-color="#d7262f" data-info="/#privacidad"></script>
+   Uso: <script src="/cookies.js" data-metricool="CLAVE" data-color="#1b34ff" data-info="/#privacidad"></script>
    Cualquier botón con data-cookies vuelve a abrir el aviso para cambiar de idea. */
 (function () {
   const d = document.currentScript.dataset, GUARDADO = 'cookies-eleccion', DIAS = 365;
   const css = `
-  .ck{position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:560px;margin:0 auto;background:#fff;color:#222;border-radius:16px;padding:16px 18px;box-shadow:0 12px 40px rgba(0,0,0,.45);font:15px/1.45 system-ui,sans-serif}
-  .ck p{margin:0 0 12px;max-width:none;color:#222}.ck a{color:#222;text-decoration:underline}
+  .ck{position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:560px;margin:0 auto;background:#fff;color:#0b1557;border-radius:16px;padding:16px 18px;box-shadow:0 12px 40px rgba(0,0,0,.45);font:15px/1.45 system-ui,sans-serif}
+  .ck p{margin:0 0 12px;max-width:none;color:#0b1557}.ck a{color:#0b1557;text-decoration:underline}
   .ck div{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-  .ck button{min-height:46px;border:2px solid #222;border-radius:10px;background:#fff;color:#222;font:700 15px system-ui,sans-serif;cursor:pointer}
-  .ck button:focus-visible,.emb:focus-visible{outline:3px solid ${d.color || '#f2a93b'};outline-offset:2px}
+  .ck button{min-height:46px;border:2px solid #0b1557;border-radius:10px;background:#fff;color:#0b1557;font:700 15px system-ui,sans-serif;cursor:pointer}
+  .ck button:focus-visible,.emb:focus-visible{outline:3px solid ${d.color || '#1b34ff'};outline-offset:2px}
   [data-cookies]{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
-  .emb{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;width:100%;min-height:150px;padding:20px;border:0;border-radius:inherit;background:#1b1715;color:#fff;font:700 17px system-ui,sans-serif;text-align:center;cursor:pointer}
+  .emb{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;width:100%;min-height:150px;padding:20px;border:0;border-radius:inherit;background:#1b34ff;color:#fff;font:700 17px system-ui,sans-serif;text-align:center;cursor:pointer}
   .emb small{font-weight:400;font-size:13px;line-height:1.4;color:#d5cdc6;max-width:34ch}
-  .tt:has(.emb){background:#1b1715}.tt blockquote:has(+.emb){display:none!important}`;
+  .tt:has(.emb){background:#1b34ff}.tt blockquote:has(+.emb){display:none!important}`;
   const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
   const leer = () => {

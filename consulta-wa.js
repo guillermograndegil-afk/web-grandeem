@@ -4,22 +4,22 @@
    Desde el 22/12/2026 espera a que la consulta quede guardada: si falla, lo dice, no borra
    lo escrito y deja reintentar o seguir por WhatsApp. Los formularios de contacto de las dos
    webs usan lo mismo a través de window.consultaWeb.tramitar.
-   Uso: <script src="consulta-wa.js" data-api="/api/consulta" data-marca="Calle Botica" data-color="#d7262f"></script>
+   Uso: <script src="consulta-wa.js" data-api="/api/consulta" data-marca="Calle Botica" data-color="#1b34ff"></script>
    Vale para todos los enlaces a wa.me de la página, también los que se crean después (packs, chat). */
 (function () {
   const me = document.currentScript, d = (me && me.dataset) || {};
-  const API = d.api || '/api/consulta', MARCA = d.marca || 'Calle Botica', COLOR = d.color || '#d7262f';
+  const API = d.api || '/api/consulta', MARCA = d.marca || 'Calle Botica', COLOR = d.color || '#1b34ff';
   const GUARDADO = 'consulta-wa', ESPERA = 8000;
   let borrador = {}; // lo escrito en la ventana, solo en memoria, por si se cierra sin querer
   const css = `
   .cw-fondo{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:10000;display:flex;align-items:center;justify-content:center;padding:16px}
-  .cw-caja{position:relative;box-sizing:border-box;background:#fff;color:#222;border-radius:16px;max-width:380px;width:100%;max-height:calc(100vh - 32px);overflow:auto;padding:20px;text-align:left;font:15px/1.4 system-ui,sans-serif;box-shadow:0 12px 40px rgba(0,0,0,.4)}
-  .cw-caja h3{margin:0 28px 6px 0;font-size:19px;color:#222}.cw-caja p{margin:0 0 12px;color:#555;font-size:14px}
+  .cw-caja{position:relative;box-sizing:border-box;background:#fff;color:#0b1557;border-radius:16px;max-width:380px;width:100%;max-height:calc(100vh - 32px);overflow:auto;padding:20px;text-align:left;font:15px/1.4 system-ui,sans-serif;box-shadow:0 12px 40px rgba(0,0,0,.4)}
+  .cw-caja h3{margin:0 28px 6px 0;font-size:19px;color:#0b1557}.cw-caja p{margin:0 0 12px;color:#555;font-size:14px}
   .cw-caja label{display:block;font-size:13px;font-weight:600;margin:10px 0 4px}
-  .cw-caja input[type=text],.cw-caja input[type=tel],.cw-caja input[type=date]{width:100%;box-sizing:border-box;padding:11px;border:1px solid #bbb;border-radius:10px;font:15px system-ui,sans-serif;background:#fff;color:#222;margin:0;color-scheme:light}
+  .cw-caja input[type=text],.cw-caja input[type=tel],.cw-caja input[type=date]{width:100%;box-sizing:border-box;padding:11px;border:1px solid #bbb;border-radius:10px;font:15px system-ui,sans-serif;background:#fff;color:#0b1557;margin:0;color-scheme:light}
   .cw-caja input[type=checkbox]{appearance:auto;-webkit-appearance:checkbox;width:18px;height:18px;min-width:0;flex:none;margin:1px 0 0;padding:0;background:none;border:0}
   .cw-caja .cw-ok{display:flex;gap:8px;align-items:flex-start;font-weight:400;font-size:12px;color:#555;margin-top:12px}
-  .cw-caja .cw-ok a{color:#222;text-decoration:underline}
+  .cw-caja .cw-ok a{color:#0b1557;text-decoration:underline}
   .cw-caja .cw-err{color:#b00020;font-size:13px;min-height:18px;margin-top:8px}
   .cw-caja button[type=submit]{width:100%;margin-top:6px;padding:13px;border:0;border-radius:10px;background:#25d366;color:#06240f;font:700 16px system-ui,sans-serif;cursor:pointer}
   .cw-caja .cw-sin,.cw-caja .cw-x{background:none;border:0;color:#555;font-size:13px;text-decoration:underline;cursor:pointer;padding:8px 0 0;display:block;margin:0 auto}
