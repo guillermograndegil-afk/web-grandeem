@@ -1,10 +1,10 @@
 /* Chat con nota de voz antes de WhatsApp — Calle Botica / GEM.
    Uso: <script src="chat-audio.js" data-wa="34699652218" data-nombre="Calle Botica" data-foto="img/chat.jpg"
-        data-color="#d7262f" data-saludo="¡Hola! Te escribo desde la web 👋" data-audios="audio/cb-1.m4a|audio/cb-2.m4a"
+        data-color="#1b34ff" data-saludo="¡Hola! Te escribo desde la web 👋" data-audios="audio/cb-1.m4a|audio/cb-2.m4a"
         data-textos="Texto del audio 1|Texto del audio 2">  (cerrar la etiqueta script) */
 (function () {
   const me = document.currentScript || document.getElementById('chat-audio'), d = (me && me.dataset) || {};
-  const WA = d.wa, NOMBRE = d.nombre || 'Calle Botica', FOTO = d.foto || '', COLOR = d.color || '#d7262f';
+  const WA = d.wa, NOMBRE = d.nombre || 'Calle Botica', FOTO = d.foto || '', COLOR = d.color || '#1b34ff';
   const SALUDO = d.saludo || '¡Hola! Te escribo desde la web 👋';
   const HOLA = d.hola || '¡Hola! Gracias por escribirnos 🙌 Seguimos por WhatsApp y nos cuentas tu fecha.';
   const AUD = (d.audios || '').split('|').filter(Boolean), TXT = (d.textos || '').split('|');
@@ -18,7 +18,7 @@
   .ca-h small{display:block;opacity:.85;font-size:12px}.ca-h button{margin-left:auto;background:none;border:0;color:#fff;font-size:20px;cursor:pointer}
   .ca-b{padding:14px 12px;min-height:110px}
   .ca-m{background:#fff;border-radius:0 10px 10px 10px;padding:8px 10px;max-width:92%;box-shadow:0 1px 1px rgba(0,0,0,.12)}
-  .ca-p{display:flex;align-items:center;gap:8px}.ca-p button{width:34px;height:34px;border-radius:50%;border:0;background:${COLOR};color:${COLOR === "#f2a93b" ? "#16120b" : "#fff"};cursor:pointer;flex:none}
+  .ca-p{display:flex;align-items:center;gap:8px}.ca-p button{width:34px;height:34px;border-radius:50%;border:0;background:${COLOR};color:${COLOR === "#f7ee2b" ? "#0b1557" : "#fff"};cursor:pointer;flex:none}
   .ca-bars{display:flex;align-items:center;gap:2px;height:28px;flex:1}.ca-bars i{flex:1;background:#b8c2c8;border-radius:2px;min-height:3px}.ca-bars i.v{background:${COLOR}}
   .ca-t{font-size:12px;color:#667;margin-left:4px}.ca-txt{font-size:13px;color:#333;margin-top:6px}
   .ca-go{display:block;text-align:center;background:#25d366;color:#06240f;text-decoration:none;font-weight:700;padding:13px;margin:0 12px 12px;border-radius:10px}`;
