@@ -742,7 +742,7 @@ document.querySelectorAll('video[autoplay]').forEach(v=>{v.muted=true;const p=v.
 .blnv video{display:block;width:100%;height:100%;object-fit:cover}
 .blnt h2{margin-top:12px}
 @media(max-width:760px){.bln{grid-template-columns:1fr;gap:22px}.blnv{max-width:340px;width:100%;margin:0 auto}}
-</style>
+footer :focus-visible{outline-color:#f7ee2b}</style>
 <script>
 document.addEventListener('DOMContentLoaded',()=>{const v=document.querySelector('.blnv video');if(v)v.addEventListener('play',()=>{const b=document.getElementById('spb'),sp=document.getElementById('sp');if(b&&sp&&!sp.hidden&&b.getAttribute('aria-label')==='Pausar música')b.click()})});
 </script>
